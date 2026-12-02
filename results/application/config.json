@@ -1,0 +1,12 @@
+{
+  "epsilon_px": 0.25,
+  "eta_px": 0.1,
+  "max_calls": 257,
+  "point_max_splits": 200000,
+  "pixel_to_um": 3.96875,
+  "trace": false,
+  "purpose": "official application LC; fixed after analytic tests and 62 valid pilot cases across four Series/six stages",
+  "representative": "(L+U)/2; numerical half-gap retained; failures excluded rather than assigned zero",
+  "geometry": "union of masks retaining holes; central positive Gridline segment midpoint; reflex cuts; fixed S; trim 0.1 per endpoint",
+  "retry_rule": "only budget failures, same tolerances/geometry; max_calls=1025, point_max_splits=1000000; results kept separately"
+}

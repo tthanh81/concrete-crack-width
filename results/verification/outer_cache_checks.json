@@ -1,0 +1,18 @@
+{
+  "checked_runs": 144,
+  "compared_fields": [
+    "L",
+    "U",
+    "gap",
+    "width_mid",
+    "t_best",
+    "ell_best",
+    "u_best",
+    "theta_best",
+    "n_calls",
+    "splits",
+    "chord_calls",
+    "status"
+  ],
+  "result": "exact equality; caches keyed by interval endpoints and both neighbors; point bounds immutable"
+}

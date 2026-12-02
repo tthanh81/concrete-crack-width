@@ -1,0 +1,3 @@
+﻿configuration,n,converged,n_calls_median,chord_calls_median,gap_median,converged_seconds_median,converged_calls_median
+L,72,24,129,268040,0.764520617907479,0.00241770001593977,1.5
+LC,72,72,5,24167,0.215167166731653,0.0109837000491098,5

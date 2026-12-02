@@ -1,0 +1,10 @@
+{
+  "weights_sha256": "7512211c5408185e18e7d130e0760770f7117d7bcd69e3c3819aad0e93eeb9ee",
+  "torch": "2.14.1+cpu",
+  "end2end": false,
+  "device": "CPU",
+  "conf": 0.25,
+  "iou": 0.7,
+  "imgsz": 640,
+  "scope": "8 fixed real patches; replay inference only, no retraining and no test-set reevaluation"
+}

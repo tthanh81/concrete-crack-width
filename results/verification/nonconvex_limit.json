@@ -1,0 +1,13 @@
+{
+  "r": 0.8,
+  "R": 1.2,
+  "convex_formula": 3.6,
+  "theta": 0.15707963267948966,
+  "step": 1e-06,
+  "width_difference": 3.999999999892978e-06,
+  "claimed_bound": 3.59999999999985e-06,
+  "ratio": 3.999999999893145,
+  "nonconvex_midpoint_radius": 0.9778114571891864,
+  "boundary_radius_at_midpoint": 0.8,
+  "result": "formula not valid without convexity"
+}

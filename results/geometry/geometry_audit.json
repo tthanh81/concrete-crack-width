@@ -1,0 +1,268 @@
+{
+  "rows": 19098,
+  "valid": 15895,
+  "statuses": {
+    "valid": 15895,
+    "no_intersection": 1863,
+    "no_valid_mask": 1326,
+    "geometry_error": 14
+  },
+  "seconds": 2860.0737609999487,
+  "trim": 0.1,
+  "unit": "pixel",
+  "mask_files": [
+    {
+      "name": "mask_CMd_0.23_20mths_Image1.npz",
+      "sha256": "c5791e861f2a905a3cf236379c010a8a1d4711b109a5f68516362d1639e9006a",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.23_20mths_Image2.npz",
+      "sha256": "623464142d2802274e1792cb20979e833299c0fa117b7dc8f0dd10e770a7b8f8",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.23_20mths_Image3.npz",
+      "sha256": "4c239318acb3ef84fcc465dea586b2ac65e65335f42052f2f627f5664e1c1b72",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.23_20mths_Image4.npz",
+      "sha256": "d73850cdc6db6c202012e9bca48da53f421009e02a6987aca0754b494296d130",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.23_20mths_Image5.npz",
+      "sha256": "e7114cca8dc25c1bae52c5b084b0f0b852e84bea7f6e41c964fb6c8d5793f171",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.23_20mths_Image6.npz",
+      "sha256": "73536ddfe64fbfcf24d7a89b315a20c45988a4cc8ad3ecd787572782886a133c",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.23_20mths_Image7.npz",
+      "sha256": "cc5d66484ffc6910c1bc957df45352a885c4f3ce46151640bca960553918e540",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.23_20mths_Image8.npz",
+      "sha256": "5a5e8c47708feb00faaf9c3e9b46006f920230bbf4dc7912589806ade3dde318",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.23_2mths_Image1.npz",
+      "sha256": "971a5532b43041410bb98aa164666f61049aeb9db9164aed29bdc411b38d8024",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.23_2mths_Image2.npz",
+      "sha256": "6234a3f96a9db4b39fc18123da4539913f534a412a7fbccae98ed8919bfd9f8d",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.23_2mths_Image3.npz",
+      "sha256": "d35625978e7d7e1f3658f232a05b6b7587ab3c46586b71e2e37dced9c995100c",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.23_2mths_Image4.npz",
+      "sha256": "b1a00a81089433548b05bd901f50105c8b5d6720598276508a76ef7ae23d0671",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.23_2mths_Image5.npz",
+      "sha256": "6c970758c0fbae8d4da142c31807167a4bf2d2ea347688078d873d5ecd899787",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.23_2mths_Image6.npz",
+      "sha256": "08784d64d148e80785ab83573fe1d4a7eebd6cd3fa9d7fe3e22291c2730e037f",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.23_2mths_Image7.npz",
+      "sha256": "e523631a8620e192ff7b2f379db0d242bee480f9d32568d8874f04306f0f4ce6",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.23_2mths_Image8.npz",
+      "sha256": "a44c9a0f949675fd70e4fc26e7ec90f0afa8c680925382dd552f5100bd9016ce",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.28_20mths_Image1.npz",
+      "sha256": "eeb8d04b87688096887b9cb367f283bf5ae28143d59909d92f932b6a1163daaa",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.28_20mths_Image2.npz",
+      "sha256": "80defe09ae964ea54f438c80f78f17b80bef72f068da968a384d2164adebab82",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.28_20mths_Image3.npz",
+      "sha256": "4b0068dab3970e1dce68857c3b57d7704f8161c7fba8e76a51cd7d013d98c624",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.28_20mths_Image4.npz",
+      "sha256": "ecc97defba407d0a1e4cf210ba47662f8268411bfe9c8033280fb06fa83bad4a",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.28_2mths_Image1.npz",
+      "sha256": "20503ff2dca4bca7a15a627d86a627f336859cb31b36bd1563ba8ca279017847",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.28_2mths_Image10.npz",
+      "sha256": "f13cb60ac2f5bfac2c6090e529c33c41fb3ca26e2a310016b6f87f9c35da00e6",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.28_2mths_Image11.npz",
+      "sha256": "5b2641a1d51d9eca185c54019ee140158ba2d4cc7c382ea5a6213ceb314da149",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.28_2mths_Image12.npz",
+      "sha256": "ac9b21e927c1a2554279bb37492f889f11daf8911c3f6425b5ad5d62907dfa51",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.28_2mths_Image13.npz",
+      "sha256": "05ff70e0e923e4d3fe12dc772057cbf780f13fd64dc9b570179bbc8b8095cbc3",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.28_2mths_Image14.npz",
+      "sha256": "f4b8daa8ba447ae2f25bd63be157c6e1a8a91f8c3f95842c48eab5c6bbb28bf6",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.28_2mths_Image15.npz",
+      "sha256": "189fdcc523f4c8a2b4018c02f86ea3b8edcaf3769ba36bf84e3dc07cb50126af",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.28_2mths_Image16.npz",
+      "sha256": "93a3eec23c4499743e713683941229305f81a3651b530b336e5321eb15c9c0ba",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.28_2mths_Image2.npz",
+      "sha256": "b55d600b076e4153bc6fe1da8742a78495741b3500ef55521b13f9ff95e5fa7a",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.28_2mths_Image3.npz",
+      "sha256": "3cf708422481019411560083c7c65d59a6913a05ac5496bc73d6a2b22c4a6e67",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.28_2mths_Image4.npz",
+      "sha256": "9c546791ff2a9219ac8aa880bfac3b095725bd62f338be4294005173da20986d",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.28_2mths_Image5.npz",
+      "sha256": "509dbcad3b5b39a764f263e324a2d7e16bee297599715d5c0877194ceba628d5",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.28_2mths_Image6.npz",
+      "sha256": "ce394f44f311c5726753f2bb6622597e86facc1ed1d936f0c8a8e1ab24f0ae61",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.28_2mths_Image7.npz",
+      "sha256": "3ee8491486e51072300f901dd4dabed961c20a017b31c9eae3044a3d9a35da45",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.28_2mths_Image8.npz",
+      "sha256": "99ec40641325e4442906272d5e2c4ddb27bbbdf1f8658905726300c192ae27b1",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    },
+    {
+      "name": "mask_CMd_0.28_2mths_Image9.npz",
+      "sha256": "56c1ae3cba0d72f703537ef120bc700cebd27e9cc2dbfe4e22339ee2936f5060",
+      "model": "colab_runs/yolo26n_self_healing_finetuned/weights/best.pt#logodds_0.0",
+      "conf": 0.25,
+      "level": 0.0
+    }
+  ],
+  "csv_sha256": "ccca7965b225f77d35567573bb557a6e0476122c381e14ab1bda898df9f9b909"
+}

@@ -1,0 +1,17 @@
+{
+  "tables_equal_current_report": [
+    "day28.tex",
+    "geometry_counts.tex",
+    "geometry_properties.tex",
+    "intervals.tex",
+    "late_change.tex",
+    "rq1.tex",
+    "rq2.tex",
+    "solver_sensitivity.tex",
+    "thresholds.tex"
+  ],
+  "cohorts": true,
+  "mean_signed_difference": 58.8166812572178,
+  "mean_numeric_half_gap": 0.393275708211063,
+  "passed": true
+}

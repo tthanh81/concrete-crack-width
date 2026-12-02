@@ -1,0 +1,30 @@
+[
+  {
+    "patch_file": "patch_CMd_0.23_20mths_Image3.npz",
+    "mask_file": "mask_CMd_0.23_20mths_Image3.npz",
+    "roi_id": "1910-3900",
+    "candidate_count": 86,
+    "criterion": "median lexicographic Gridline among valid Stage-1 geometries; no result-based selection"
+  },
+  {
+    "patch_file": "patch_CMd_0.23_2mths_Image6.npz",
+    "mask_file": "mask_CMd_0.23_2mths_Image6.npz",
+    "roi_id": "2749-6216",
+    "candidate_count": 47,
+    "criterion": "median lexicographic Gridline among valid Stage-1 geometries; no result-based selection"
+  },
+  {
+    "patch_file": "patch_CMd_0.28_20mths_Image3.npz",
+    "mask_file": "mask_CMd_0.28_20mths_Image3.npz",
+    "roi_id": "2883-8808",
+    "candidate_count": 41,
+    "criterion": "median lexicographic Gridline among valid Stage-1 geometries; no result-based selection"
+  },
+  {
+    "patch_file": "patch_CMd_0.28_2mths_Image16.npz",
+    "mask_file": "mask_CMd_0.28_2mths_Image16.npz",
+    "roi_id": "2738-2096",
+    "candidate_count": 10,
+    "criterion": "median lexicographic Gridline among valid Stage-1 geometries; no result-based selection"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "records": 100,
+  "point_evaluations": 444,
+  "max_abs_difference": 0.0,
+  "points_with_different_call_counts": 0,
+  "passed": true,
+  "reference_sha256": "d098908a403e163a84717c3cf0d95481d0a13a3772cdf90f0b2a69166e1df22b",
+  "arithmetic": "binary64; LLVM fastmath disabled; numerical agreement is not an interval certificate"
+}

@@ -1,0 +1,13 @@
+{
+  "epsilon_px": 0.25,
+  "eta_px": 0.1,
+  "max_calls": 1025,
+  "point_max_splits": 1000000,
+  "pixel_to_um": 3.96875,
+  "trace": false,
+  "backend": "numba",
+  "purpose": "predefined retry only for budget failures; same geometry and tolerances",
+  "representative": "(L+U)/2; numerical half-gap retained; failures excluded rather than assigned zero",
+  "geometry": "union retaining holes; central Gridline intersection midpoint; reflex cuts; fixed S; trim=0.1 per endpoint",
+  "retry_rule": "only budget failures, same tolerances/geometry; max_calls=1025, point_max_splits=1000000; separate retry results"
+}
