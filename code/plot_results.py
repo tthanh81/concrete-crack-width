@@ -55,25 +55,8 @@ def main():
    ax.vlines(3+offset,l.CCR28_min,l.CCR28_max,color=col,lw=2);ax.plot(3+offset,l.CCR28_full,'s',c=col)
   ax.set(title=label,ylabel='CCR ngày 28 (%)',xticks=range(4),xticklabels=['C','>20 µm','>50 µm','Bỏ từng ảnh']);ax.grid(axis='y',alpha=.2);ax.legend(fontsize=8)
  save(fig,'ccr_sensitivity')
- # L/LC comparisons only when the complete fixed sample is present.
- samples={}
- for name in ['budget','tolerance']:
-  p=ROOT/'results'/('rq1_'+name+'_cached')/'results.jsonl'
-  rows=[json.loads(l) for l in p.read_text(encoding='utf-8').splitlines()]
-  if len(rows)!=144:continue
-  q=pd.DataFrame(rows);samples[name]=q
- if len(samples)==2:
-  fig,axs=plt.subplots(2,2,figsize=(9,6.5),layout='constrained')
-  for col,(name,q) in enumerate(samples.items()):
-   pair=q.pivot(index='record_id',columns='configuration',values=['n_calls','gap','status','chord_calls'])
-   for mode,color in [('L','#0072B2'),('LC','#D55E00')]:
-    z=q[q.configuration==mode].sort_values('record_id');axs[0,col].plot(range(1,73),z.n_calls,'o',ms=3,c=color,label=mode)
-    axs[1,col].plot(range(1,73),z.gap,'o',ms=3,c=color,label=mode)
-   axs[0,col].set_yscale('log');axs[1,col].set_yscale('log')
-   axs[0,col].set(title='Cùng ngân sách 129' if name=='budget' else 'Cùng dung sai; trần 4.097',ylabel='Số lần gọi tại điểm')
-   axs[1,col].axhline(.25,c='k',ls='--',lw=1);axs[1,col].set(xlabel='Thứ tự bản ghi cố định',ylabel='Gap (điểm ảnh)')
-   for row in range(2):axs[row,col].grid(alpha=.2);axs[row,col].legend(fontsize=8)
-  save(fig,'rq1_comparison')
+ from rq1_outputs import plot
+ plot(ROOT,OUT)
  print('Created new result figures')
 
 if __name__=='__main__':main()

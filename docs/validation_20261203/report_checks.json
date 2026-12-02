@@ -1,0 +1,18 @@
+{
+  "pages": 66,
+  "bibliography_items": 13,
+  "undefined_citations": false,
+  "report_pdf_sha256": "4ff9b7ed271f38311007d14ac055f048bfbe4a4e0aae72d30e1cd3fcb82ad279",
+  "changed_report_entries": [
+    "Sections/03-PhuongPhap.tex",
+    "Sections/04-KetQua.tex",
+    "Sections/05-KetLuan.tex",
+    "Sections/generated/rq1.tex",
+    "Images/revision/rq1_comparison.png"
+  ],
+  "captions_and_labels_preserved": true,
+  "unchanged_original_entries": 118,
+  "compact_pdf_text_exact": true,
+  "compact_image_resolution_dpi": 250,
+  "image_jpeg_quality": 95
+}

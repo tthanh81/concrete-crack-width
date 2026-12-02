@@ -29,7 +29,9 @@ def main():
    with q.open('wb') as f:
     for s in entry['stored']:
      with (REPO/s['path']).open('rb') as src:shutil.copyfileobj(src,f)
-  elif entry['encoding']=='gzip':q.write_bytes(gzip.decompress((REPO/entry['stored'][0]['path']).read_bytes()))
+  elif entry['encoding'] in ('gzip','gzip_parts'):
+   packed=b''.join((REPO/s['path']).read_bytes() for s in entry['stored'])
+   q.write_bytes(gzip.decompress(packed))
   else:shutil.copy2(REPO/entry['stored'][0]['path'],q)
   if not entry['edited'] and sha(q)!=entry['source_sha256']:raise ValueError('Restored input mismatch: '+str(q))
  shutil.copytree(REPO/'docs/table_reference',dest/'docs/table_reference')
