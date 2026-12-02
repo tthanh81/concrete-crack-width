@@ -1,0 +1,2342 @@
+[
+  {
+    "source": "BAN_GIAO.md",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 4602
+  },
+  {
+    "source": "CHANGELOG_DO_AN_CA_NHAN.md",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 6469
+  },
+  {
+    "source": "CHECKPOINT_REPORT_REVISION_20261129.md",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 1380
+  },
+  {
+    "source": "code/analysis_helpers.py",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 604
+  },
+  {
+    "source": "code/analyze_color_sensitivity.py",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 1657
+  },
+  {
+    "source": "code/analyze_results.py",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 8902
+  },
+  {
+    "source": "code/application_config.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 634
+  },
+  {
+    "source": "code/application_numba_config.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 654
+  },
+  {
+    "source": "code/audit_profile_alignment.py",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 1667
+  },
+  {
+    "source": "code/audit_report_structure.py",
+    "decision": "excluded",
+    "reason": "Biên dịch/kiểm tra cấu trúc LaTeX, hướng dẫn đường dẫn máy cũ hoặc cấu hình pilot; không thuộc bộ chạy nộp.",
+    "bytes": 6881
+  },
+  {
+    "source": "code/audit_training.py",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 2630
+  },
+  {
+    "source": "code/compile_report.py",
+    "decision": "excluded",
+    "reason": "Biên dịch/kiểm tra cấu trúc LaTeX, hướng dẫn đường dẫn máy cũ hoặc cấu hình pilot; không thuộc bộ chạy nộp.",
+    "bytes": 1982
+  },
+  {
+    "source": "code/extend_analysis.py",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 3536
+  },
+  {
+    "source": "code/extract_illustration_samples.py",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 1984
+  },
+  {
+    "source": "code/finalize_application.py",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 1736
+  },
+  {
+    "source": "code/geometry_notebook.py",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 21053
+  },
+  {
+    "source": "code/make_report_tables.py",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 7579
+  },
+  {
+    "source": "code/pilot2_config.json",
+    "decision": "excluded",
+    "reason": "Biên dịch/kiểm tra cấu trúc LaTeX, hướng dẫn đường dẫn máy cũ hoặc cấu hình pilot; không thuộc bộ chạy nộp.",
+    "bytes": 188
+  },
+  {
+    "source": "code/pilot_config.json",
+    "decision": "excluded",
+    "reason": "Biên dịch/kiểm tra cấu trúc LaTeX, hướng dẫn đường dẫn máy cũ hoặc cấu hình pilot; không thuộc bộ chạy nộp.",
+    "bytes": 167
+  },
+  {
+    "source": "code/plot_algorithms.py",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 8029
+  },
+  {
+    "source": "code/plot_distributions.py",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 1861
+  },
+  {
+    "source": "code/plot_method_diagrams.py",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 2360
+  },
+  {
+    "source": "code/plot_real_geometry.py",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 6170
+  },
+  {
+    "source": "code/plot_results.py",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 5285
+  },
+  {
+    "source": "code/plot_training.py",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 1349
+  },
+  {
+    "source": "code/point_width_numba.py",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 1731
+  },
+  {
+    "source": "code/prepare_geometry.py",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 10767
+  },
+  {
+    "source": "code/README.md",
+    "decision": "excluded",
+    "reason": "Biên dịch/kiểm tra cấu trúc LaTeX, hướng dẫn đường dẫn máy cũ hoặc cấu hình pilot; không thuộc bộ chạy nộp.",
+    "bytes": 5952
+  },
+  {
+    "source": "code/requirements-inference.txt",
+    "decision": "excluded",
+    "reason": "Chuyển nguyên nội dung lên requirements ở gốc, tránh trùng.",
+    "bytes": 89
+  },
+  {
+    "source": "code/requirements.txt",
+    "decision": "excluded",
+    "reason": "Chuyển nguyên nội dung lên requirements ở gốc, tránh trùng.",
+    "bytes": 107
+  },
+  {
+    "source": "code/retry_config.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 620
+  },
+  {
+    "source": "code/rq1_budget_config.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 660
+  },
+  {
+    "source": "code/rq1_tolerance_config.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 664
+  },
+  {
+    "source": "code/run_experiments.py",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 4510
+  },
+  {
+    "source": "code/run_inference_check.py",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 3047
+  },
+  {
+    "source": "code/run_sensitivity.py",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 2035
+  },
+  {
+    "source": "code/segmentation_from_notebook.py",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 2941
+  },
+  {
+    "source": "code/select_rq1.py",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 1466
+  },
+  {
+    "source": "code/verify_algorithms.py",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 5080
+  },
+  {
+    "source": "code/verify_compiled_backend.py",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 1452
+  },
+  {
+    "source": "code/verify_geometry.py",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 1476
+  },
+  {
+    "source": "code/verify_nonconvex_limit.py",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 1759
+  },
+  {
+    "source": "code/verify_outer_cache.py",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 1543
+  },
+  {
+    "source": "code/width_algorithms.py",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 10768
+  },
+  {
+    "source": "data/krkCMd_table.csv",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 56292603
+  },
+  {
+    "source": "data/training/crack_seg_baseline/args.yaml",
+    "decision": "excluded",
+    "reason": "Trọng số nền/args đường dẫn huấn luyện: không cần để phân tích hoặc tái suy luận tám patch bằng trọng số tinh chỉnh; log nền vẫn giữ để vẽ.",
+    "bytes": 1729
+  },
+  {
+    "source": "data/training/crack_seg_baseline/weights/best.pt",
+    "decision": "excluded",
+    "reason": "Trọng số nền/args đường dẫn huấn luyện: không cần để phân tích hoặc tái suy luận tám patch bằng trọng số tinh chỉnh; log nền vẫn giữ để vẽ.",
+    "bytes": 6615453
+  },
+  {
+    "source": "data/training/yolo26n_self_healing_finetuned/args.yaml",
+    "decision": "excluded",
+    "reason": "Trọng số nền/args đường dẫn huấn luyện: không cần để phân tích hoặc tái suy luận tám patch bằng trọng số tinh chỉnh; log nền vẫn giữ để vẽ.",
+    "bytes": 1869
+  },
+  {
+    "source": "data/training/yolo26n_self_healing_finetuned/results.csv",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 7332
+  },
+  {
+    "source": "data/training/yolo26n_self_healing_finetuned/weights/best.pt",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 6604893
+  },
+  {
+    "source": "DEFENSE_CHECKLIST.md",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 6529
+  },
+  {
+    "source": "EXPERIMENT_PROTOCOL.md",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 2778
+  },
+  {
+    "source": "hcmut.sty",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 5931
+  },
+  {
+    "source": "Images/alg1_series_stage_errors.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 307457
+  },
+  {
+    "source": "Images/alg1_vs_manwidth_comparison.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 1449444
+  },
+  {
+    "source": "Images/all_4_series_convex_domain_6stages.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 12415062
+  },
+  {
+    "source": "Images/all_4_series_skeleton_point_6stages.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 13055794
+  },
+  {
+    "source": "Images/bachkhoa_logo.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 38349
+  },
+  {
+    "source": "Images/baseline_distribution.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 101167
+  },
+  {
+    "source": "Images/compare_8_test_patches_4x4.png",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 7988347
+  },
+  {
+    "source": "Images/convex_bounds.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 81248
+  },
+  {
+    "source": "Images/convex_bounds_broken_19.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 107709
+  },
+  {
+    "source": "Images/convex_gap.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 72166
+  },
+  {
+    "source": "Images/convex_partition.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 64652
+  },
+  {
+    "source": "Images/curve_trapezoid_comparison.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 113268
+  },
+  {
+    "source": "Images/curve_trapezoid_geometry.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 95964
+  },
+  {
+    "source": "Images/fig_branch_junction_adjustment.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 712678
+  },
+  {
+    "source": "Images/fig_dangling_pruning.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 302742
+  },
+  {
+    "source": "Images/fig_delaunay_vs_cdt.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 355356
+  },
+  {
+    "source": "Images/fig_finetune_curves.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 296604
+  },
+  {
+    "source": "Images/fig_spike_jitter_adjustment.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 266768
+  },
+  {
+    "source": "Images/H1_doi_chieu_cap.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 630805
+  },
+  {
+    "source": "Images/H2_do_rong.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 257384
+  },
+  {
+    "source": "Images/H3_CCR.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 270903
+  },
+  {
+    "source": "Images/H4_sai_khac_Series.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 249888
+  },
+  {
+    "source": "Images/H5_so_sanh_nhom.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 120654
+  },
+  {
+    "source": "Images/H6_do_nhay_CCR.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 188777
+  },
+  {
+    "source": "Images/H7_anh_huong_bo_anh.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 192323
+  },
+  {
+    "source": "Images/hcmut.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 15500
+  },
+  {
+    "source": "Images/hinh-2-1.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 29204
+  },
+  {
+    "source": "Images/hinh-2-2.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 92526
+  },
+  {
+    "source": "Images/hinh-2-3.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 49619
+  },
+  {
+    "source": "Images/hinh-2-4.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 110621
+  },
+  {
+    "source": "Images/hinh-2-5.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 87374
+  },
+  {
+    "source": "Images/hinh-2-6.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 51351
+  },
+  {
+    "source": "Images/hinh-4-1.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 3073752
+  },
+  {
+    "source": "Images/hinh-4-2.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 142647
+  },
+  {
+    "source": "Images/hinh-4-3.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 87648
+  },
+  {
+    "source": "Images/hinh-4-4.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 84141
+  },
+  {
+    "source": "Images/hinh-b-1.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 69136
+  },
+  {
+    "source": "Images/lake_bounds.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 89064
+  },
+  {
+    "source": "Images/loo_trends.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 226848
+  },
+  {
+    "source": "Images/manwidth_figX1_timecourse.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 190715
+  },
+  {
+    "source": "Images/manwidth_figX2_ccr28_categories.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 87648
+  },
+  {
+    "source": "Images/manwidth_figX3_late_change.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 84141
+  },
+  {
+    "source": "Images/manwidth_table7_zero_baseline.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 161532
+  },
+  {
+    "source": "Images/manwidth_table8_intervals.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 158870
+  },
+  {
+    "source": "Images/minh_hoa_bien_CMd_0.23_20mths.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 5181712
+  },
+  {
+    "source": "Images/minh_hoa_bien_CMd_0.28_20mths.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 5273955
+  },
+  {
+    "source": "Images/nonconvex_bounds_compare.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 87465
+  },
+  {
+    "source": "Images/nonconvex_gap_compare.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 96894
+  },
+  {
+    "source": "Images/nonconvex_geometry_compare.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 110712
+  },
+  {
+    "source": "Images/nonconvex_partition_compare.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 112691
+  },
+  {
+    "source": "Images/nv3_polygon.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 51442
+  },
+  {
+    "source": "Images/revision/alg1_convergence.png",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 213199
+  },
+  {
+    "source": "Images/revision/alg1_disk.png",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 208526
+  },
+  {
+    "source": "Images/revision/alg1_partition.png",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 65093
+  },
+  {
+    "source": "Images/revision/alg2_bounds.png",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 181315
+  },
+  {
+    "source": "Images/revision/alg2_convergence.png",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 173010
+  },
+  {
+    "source": "Images/revision/alg2_disk.png",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 180388
+  },
+  {
+    "source": "Images/revision/alg2_partitions.png",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 137642
+  },
+  {
+    "source": "Images/revision/baseline_ccr_distributions.png",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 156184
+  },
+  {
+    "source": "Images/revision/ccr_sensitivity.png",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 211532
+  },
+  {
+    "source": "Images/revision/ccr_trajectories.png",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 283531
+  },
+  {
+    "source": "Images/revision/geometry_coverage.png",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 218778
+  },
+  {
+    "source": "Images/revision/nonconvex_limit.png",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 191169
+  },
+  {
+    "source": "Images/revision/paired_width_differences.png",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 571680
+  },
+  {
+    "source": "Images/revision/personal_pipeline.png",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 128077
+  },
+  {
+    "source": "Images/revision/real_cut_sequence.png",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 163559
+  },
+  {
+    "source": "Images/revision/real_geometry_four_series.png",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 2228304
+  },
+  {
+    "source": "Images/revision/real_six_stages_1.png",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 2879507
+  },
+  {
+    "source": "Images/revision/real_six_stages_2.png",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 2980456
+  },
+  {
+    "source": "Images/revision/rq1_comparison.png",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 200588
+  },
+  {
+    "source": "Images/revision/segmentation_flow.png",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 131554
+  },
+  {
+    "source": "Images/revision/training_curves.png",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 357405
+  },
+  {
+    "source": "Images/revision/weighting_ccr.png",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 403190
+  },
+  {
+    "source": "Images/revision/width_trajectories.png",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 294276
+  },
+  {
+    "source": "Images/series_trends.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 220242
+  },
+  {
+    "source": "Images/step_by_step_cuts.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 599932
+  },
+  {
+    "source": "Images/weighting_trends.png",
+    "decision": "excluded",
+    "reason": "Không được đồ thị include/input/includegraphics hiện tại gọi, hoặc là logo trường; không phục vụ bộ mã.",
+    "bytes": 184750
+  },
+  {
+    "source": "main.pdf",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 18349389
+  },
+  {
+    "source": "main.tex",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 2563
+  },
+  {
+    "source": "original_sections/00-Title.tex",
+    "decision": "excluded",
+    "reason": "Bản gốc/lịch sử sửa, không phải đầu vào của kết quả báo cáo hiện tại.",
+    "bytes": 3308
+  },
+  {
+    "source": "original_sections/01-GioiThieu.tex",
+    "decision": "excluded",
+    "reason": "Bản gốc/lịch sử sửa, không phải đầu vào của kết quả báo cáo hiện tại.",
+    "bytes": 3147
+  },
+  {
+    "source": "original_sections/02-CoSoLyThuyet.tex",
+    "decision": "excluded",
+    "reason": "Bản gốc/lịch sử sửa, không phải đầu vào của kết quả báo cáo hiện tại.",
+    "bytes": 43850
+  },
+  {
+    "source": "original_sections/03-PhuongPhap.tex",
+    "decision": "excluded",
+    "reason": "Bản gốc/lịch sử sửa, không phải đầu vào của kết quả báo cáo hiện tại.",
+    "bytes": 35650
+  },
+  {
+    "source": "original_sections/04-KetQua.tex",
+    "decision": "excluded",
+    "reason": "Bản gốc/lịch sử sửa, không phải đầu vào của kết quả báo cáo hiện tại.",
+    "bytes": 35571
+  },
+  {
+    "source": "original_sections/05-KetLuan.tex",
+    "decision": "excluded",
+    "reason": "Bản gốc/lịch sử sửa, không phải đầu vào của kết quả báo cáo hiện tại.",
+    "bytes": 4583
+  },
+  {
+    "source": "original_sections/PhuLuc.tex",
+    "decision": "excluded",
+    "reason": "Bản gốc/lịch sử sửa, không phải đầu vào của kết quả báo cáo hiện tại.",
+    "bytes": 19336
+  },
+  {
+    "source": "original_sections/TaiLieuThamKhao.tex",
+    "decision": "excluded",
+    "reason": "Bản gốc/lịch sử sửa, không phải đầu vào của kết quả báo cáo hiện tại.",
+    "bytes": 9054
+  },
+  {
+    "source": "PENDING_VERIFICATION.md",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 4168
+  },
+  {
+    "source": "README_MO_VA_BIEN_DICH.md",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 1524
+  },
+  {
+    "source": "ref.bib",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 4360
+  },
+  {
+    "source": "REPORT_REVISION_TRACKER.md",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 39577
+  },
+  {
+    "source": "results/analysis/algorithm_sensitivity_summary.csv",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 475
+  },
+  {
+    "source": "results/analysis/analysis_audit.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 629
+  },
+  {
+    "source": "results/analysis/ccr_distribution.csv",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 976
+  },
+  {
+    "source": "results/analysis/ccr_numerical_bounds.csv",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 1850401
+  },
+  {
+    "source": "results/analysis/cohort_counts.csv",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 129
+  },
+  {
+    "source": "results/analysis/cohort_membership.csv",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 121410
+  },
+  {
+    "source": "results/analysis/geometry_statuses.csv",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 2637
+  },
+  {
+    "source": "results/analysis/geometry_summary.csv",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 2370
+  },
+  {
+    "source": "results/analysis/interval_summary.csv",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 3734
+  },
+  {
+    "source": "results/analysis/largest_differences.csv",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 64406
+  },
+  {
+    "source": "results/analysis/leave_image_out.csv",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 103527
+  },
+  {
+    "source": "results/analysis/leave_image_out_summary.csv",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 1270
+  },
+  {
+    "source": "results/analysis/paired_records.csv",
+    "decision": "excluded",
+    "reason": "Bảng phẳng dẫn xuất/trùng bản ghi JSONL đầy đủ; chương trình phân tích hoặc pd.DataFrame tái tạo được, không rút bớt bản ghi.",
+    "bytes": 35555821
+  },
+  {
+    "source": "results/analysis/rq1_budget_pairs.csv",
+    "decision": "excluded",
+    "reason": "Bảng phẳng dẫn xuất/trùng bản ghi JSONL đầy đủ; chương trình phân tích hoặc pd.DataFrame tái tạo được, không rút bớt bản ghi.",
+    "bytes": 2262343
+  },
+  {
+    "source": "results/analysis/rq1_pair_summary.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 382
+  },
+  {
+    "source": "results/analysis/rq1_pairs.csv",
+    "decision": "excluded",
+    "reason": "Bảng phẳng dẫn xuất/trùng bản ghi JSONL đầy đủ; chương trình phân tích hoặc pd.DataFrame tái tạo được, không rút bớt bản ghi.",
+    "bytes": 2263088
+  },
+  {
+    "source": "results/analysis/rq1_summary.csv",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 242
+  },
+  {
+    "source": "results/analysis/rq1_tolerance_pairs.csv",
+    "decision": "excluded",
+    "reason": "Bảng phẳng dẫn xuất/trùng bản ghi JSONL đầy đủ; chương trình phân tích hoặc pd.DataFrame tái tạo được, không rút bớt bản ghi.",
+    "bytes": 35618661
+  },
+  {
+    "source": "results/analysis/rq2_summary.csv",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 5074
+  },
+  {
+    "source": "results/analysis/selection_by_MANwidth.csv",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 5898
+  },
+  {
+    "source": "results/analysis/selection_effect.csv",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 1922
+  },
+  {
+    "source": "results/analysis/sensitivity_summary.csv",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 36480
+  },
+  {
+    "source": "results/analysis/solver_statuses.csv",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 807
+  },
+  {
+    "source": "results/analysis/trajectories.csv",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 2982701
+  },
+  {
+    "source": "results/analysis/trajectory_summary.csv",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 202855
+  },
+  {
+    "source": "results/application/checkpoint.json",
+    "decision": "excluded",
+    "reason": "Đầu ra/metadata lịch sử không được các chương trình đã chọn sử dụng; kết quả chính thức và nguồn kiểm chứng cần thiết đã giữ.",
+    "bytes": 146
+  },
+  {
+    "source": "results/application/config.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 644
+  },
+  {
+    "source": "results/application/results.jsonl",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 6460686
+  },
+  {
+    "source": "results/application_final/merge_audit.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 289
+  },
+  {
+    "source": "results/application_final/results.csv",
+    "decision": "excluded",
+    "reason": "Bảng phẳng dẫn xuất/trùng bản ghi JSONL đầy đủ; chương trình phân tích hoặc pd.DataFrame tái tạo được, không rút bớt bản ghi.",
+    "bytes": 35015126
+  },
+  {
+    "source": "results/application_final/results.jsonl",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 41722537
+  },
+  {
+    "source": "results/application_numba/checkpoint.json",
+    "decision": "excluded",
+    "reason": "Đầu ra/metadata lịch sử không được các chương trình đã chọn sử dụng; kết quả chính thức và nguồn kiểm chứng cần thiết đã giữ.",
+    "bytes": 146
+  },
+  {
+    "source": "results/application_numba/config.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 665
+  },
+  {
+    "source": "results/application_numba/environment.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 277
+  },
+  {
+    "source": "results/application_numba/results.csv",
+    "decision": "excluded",
+    "reason": "Bảng phẳng dẫn xuất/trùng bản ghi JSONL đầy đủ; chương trình phân tích hoặc pd.DataFrame tái tạo được, không rút bớt bản ghi.",
+    "bytes": 34719757
+  },
+  {
+    "source": "results/application_numba/results.jsonl",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 40870866
+  },
+  {
+    "source": "results/application_numba_01.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 440280
+  },
+  {
+    "source": "results/application_numba_02.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 332380
+  },
+  {
+    "source": "results/application_numba_03.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 230974
+  },
+  {
+    "source": "results/application_numba_04.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 263206
+  },
+  {
+    "source": "results/application_numba_final.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 66700
+  },
+  {
+    "source": "results/application_retry/checkpoint.json",
+    "decision": "excluded",
+    "reason": "Đầu ra/metadata lịch sử không được các chương trình đã chọn sử dụng; kết quả chính thức và nguồn kiểm chứng cần thiết đã giữ.",
+    "bytes": 139
+  },
+  {
+    "source": "results/application_retry/config.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 620
+  },
+  {
+    "source": "results/application_retry/environment.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 277
+  },
+  {
+    "source": "results/application_retry/results.csv",
+    "decision": "excluded",
+    "reason": "Bảng phẳng dẫn xuất/trùng bản ghi JSONL đầy đủ; chương trình phân tích hoặc pd.DataFrame tái tạo được, không rút bớt bản ghi.",
+    "bytes": 17134
+  },
+  {
+    "source": "results/application_retry/results.jsonl",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 19587
+  },
+  {
+    "source": "results/application_retry.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 618
+  },
+  {
+    "source": "results/application_run_01.log",
+    "decision": "excluded",
+    "reason": "Pilot/lần gián đoạn, không phải tập kết quả chính thức; cấu hình chính và retry đã lưu riêng.",
+    "bytes": 230988
+  },
+  {
+    "source": "results/color_sensitivity_run.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 11226
+  },
+  {
+    "source": "results/compile_20261130.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 5196
+  },
+  {
+    "source": "results/compile_20261130_final.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 3100
+  },
+  {
+    "source": "results/compile_audit.json",
+    "decision": "excluded",
+    "reason": "Đầu ra/metadata lịch sử không được các chương trình đã chọn sử dụng; kết quả chính thức và nguồn kiểm chứng cần thiết đã giữ.",
+    "bytes": 10999
+  },
+  {
+    "source": "results/compile_cover_fix.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 22006
+  },
+  {
+    "source": "results/compile_final.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 1098
+  },
+  {
+    "source": "results/compile_groups_clarification.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 22006
+  },
+  {
+    "source": "results/compile_release.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 22004
+  },
+  {
+    "source": "results/compile_wrapper.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 1936
+  },
+  {
+    "source": "results/compile_wrapper2.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 850
+  },
+  {
+    "source": "results/compile_wrapper_final.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 22006
+  },
+  {
+    "source": "results/compiled_verification.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 341
+  },
+  {
+    "source": "results/environment_final.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 3550
+  },
+  {
+    "source": "results/fontconfig-local.conf",
+    "decision": "excluded",
+    "reason": "Đầu ra/metadata lịch sử không được các chương trình đã chọn sử dụng; kết quả chính thức và nguồn kiểm chứng cần thiết đã giữ.",
+    "bytes": 208
+  },
+  {
+    "source": "results/geometry/geometry.csv",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 8889859
+  },
+  {
+    "source": "results/geometry/geometry.npz",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 163487239
+  },
+  {
+    "source": "results/geometry/geometry_audit.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 10410
+  },
+  {
+    "source": "results/geometry/image_mapping.csv",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 922
+  },
+  {
+    "source": "results/geometry_run.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 4162
+  },
+  {
+    "source": "results/geometry_verification_final.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 10
+  },
+  {
+    "source": "results/illustration_inputs/algorithm_results.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 51049
+  },
+  {
+    "source": "results/illustration_inputs/samples.npz",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 21097259
+  },
+  {
+    "source": "results/illustration_inputs/selection.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 1133
+  },
+  {
+    "source": "results/inference_check/inference_comparison.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 5872
+  },
+  {
+    "source": "results/inference_check/inference_contours.npz",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 147383
+  },
+  {
+    "source": "results/inference_check/inference_metadata.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 311
+  },
+  {
+    "source": "results/inference_check/width_color_sensitivity.csv",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 3511
+  },
+  {
+    "source": "results/inference_check/width_color_sensitivity.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 7067
+  },
+  {
+    "source": "results/inference_check_run.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 1206
+  },
+  {
+    "source": "results/inference_check_run2.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 1464
+  },
+  {
+    "source": "results/outer_cache_verification.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 22
+  },
+  {
+    "source": "results/pilot/checkpoint.json",
+    "decision": "excluded",
+    "reason": "Pilot/lần gián đoạn, không phải tập kết quả chính thức; cấu hình chính và retry đã lưu riêng.",
+    "bytes": 142
+  },
+  {
+    "source": "results/pilot/config.json",
+    "decision": "excluded",
+    "reason": "Pilot/lần gián đoạn, không phải tập kết quả chính thức; cấu hình chính và retry đã lưu riêng.",
+    "bytes": 203
+  },
+  {
+    "source": "results/pilot/environment.json",
+    "decision": "excluded",
+    "reason": "Pilot/lần gián đoạn, không phải tập kết quả chính thức; cấu hình chính và retry đã lưu riêng.",
+    "bytes": 277
+  },
+  {
+    "source": "results/pilot/results.csv",
+    "decision": "excluded",
+    "reason": "Pilot/lần gián đoạn, không phải tập kết quả chính thức; cấu hình chính và retry đã lưu riêng.",
+    "bytes": 4692
+  },
+  {
+    "source": "results/pilot/results.jsonl",
+    "decision": "excluded",
+    "reason": "Pilot/lần gián đoạn, không phải tập kết quả chính thức; cấu hình chính và retry đã lưu riêng.",
+    "bytes": 8654
+  },
+  {
+    "source": "results/pilot/trace_256_L.json",
+    "decision": "excluded",
+    "reason": "Pilot/lần gián đoạn, không phải tập kết quả chính thức; cấu hình chính và retry đã lưu riêng.",
+    "bytes": 4450028
+  },
+  {
+    "source": "results/pilot/trace_256_LC.json",
+    "decision": "excluded",
+    "reason": "Pilot/lần gián đoạn, không phải tập kết quả chính thức; cấu hình chính và retry đã lưu riêng.",
+    "bytes": 19320
+  },
+  {
+    "source": "results/pilot/trace_330_L.json",
+    "decision": "excluded",
+    "reason": "Pilot/lần gián đoạn, không phải tập kết quả chính thức; cấu hình chính và retry đã lưu riêng.",
+    "bytes": 4449649
+  },
+  {
+    "source": "results/pilot/trace_330_LC.json",
+    "decision": "excluded",
+    "reason": "Pilot/lần gián đoạn, không phải tập kết quả chính thức; cấu hình chính và retry đã lưu riêng.",
+    "bytes": 6375
+  },
+  {
+    "source": "results/pilot/trace_512_L.json",
+    "decision": "excluded",
+    "reason": "Pilot/lần gián đoạn, không phải tập kết quả chính thức; cấu hình chính và retry đã lưu riêng.",
+    "bytes": 1102
+  },
+  {
+    "source": "results/pilot/trace_512_LC.json",
+    "decision": "excluded",
+    "reason": "Pilot/lần gián đoạn, không phải tập kết quả chính thức; cấu hình chính và retry đã lưu riêng.",
+    "bytes": 1103
+  },
+  {
+    "source": "results/pilot/trace_622_L.json",
+    "decision": "excluded",
+    "reason": "Pilot/lần gián đoạn, không phải tập kết quả chính thức; cấu hình chính và retry đã lưu riêng.",
+    "bytes": 4452143
+  },
+  {
+    "source": "results/pilot/trace_622_LC.json",
+    "decision": "excluded",
+    "reason": "Pilot/lần gián đoạn, không phải tập kết quả chính thức; cấu hình chính và retry đã lưu riêng.",
+    "bytes": 19273
+  },
+  {
+    "source": "results/pilot/trace_868_L.json",
+    "decision": "excluded",
+    "reason": "Pilot/lần gián đoạn, không phải tập kết quả chính thức; cấu hình chính và retry đã lưu riêng.",
+    "bytes": 2089
+  },
+  {
+    "source": "results/pilot/trace_868_LC.json",
+    "decision": "excluded",
+    "reason": "Pilot/lần gián đoạn, không phải tập kết quả chính thức; cấu hình chính và retry đã lưu riêng.",
+    "bytes": 2090
+  },
+  {
+    "source": "results/pilot/trace_87_L.json",
+    "decision": "excluded",
+    "reason": "Pilot/lần gián đoạn, không phải tập kết quả chính thức; cấu hình chính và retry đã lưu riêng.",
+    "bytes": 1103
+  },
+  {
+    "source": "results/pilot/trace_87_LC.json",
+    "decision": "excluded",
+    "reason": "Pilot/lần gián đoạn, không phải tập kết quả chính thức; cấu hình chính và retry đã lưu riêng.",
+    "bytes": 1104
+  },
+  {
+    "source": "results/pilot_allseries/checkpoint.json",
+    "decision": "excluded",
+    "reason": "Pilot/lần gián đoạn, không phải tập kết quả chính thức; cấu hình chính và retry đã lưu riêng.",
+    "bytes": 141
+  },
+  {
+    "source": "results/pilot_allseries/config.json",
+    "decision": "excluded",
+    "reason": "Pilot/lần gián đoạn, không phải tập kết quả chính thức; cấu hình chính và retry đã lưu riêng.",
+    "bytes": 224
+  },
+  {
+    "source": "results/pilot_allseries/environment.json",
+    "decision": "excluded",
+    "reason": "Pilot/lần gián đoạn, không phải tập kết quả chính thức; cấu hình chính và retry đã lưu riêng.",
+    "bytes": 277
+  },
+  {
+    "source": "results/pilot_allseries/results.csv",
+    "decision": "excluded",
+    "reason": "Pilot/lần gián đoạn, không phải tập kết quả chính thức; cấu hình chính và retry đã lưu riêng.",
+    "bytes": 23123
+  },
+  {
+    "source": "results/pilot_allseries/results.jsonl",
+    "decision": "excluded",
+    "reason": "Pilot/lần gián đoạn, không phải tập kết quả chính thức; cấu hình chính và retry đã lưu riêng.",
+    "bytes": 44535
+  },
+  {
+    "source": "results/pilot_allseries_geometry/geometry.csv",
+    "decision": "excluded",
+    "reason": "Pilot/lần gián đoạn, không phải tập kết quả chính thức; cấu hình chính và retry đã lưu riêng.",
+    "bytes": 26807
+  },
+  {
+    "source": "results/pilot_allseries_geometry/geometry.npz",
+    "decision": "excluded",
+    "reason": "Pilot/lần gián đoạn, không phải tập kết quả chính thức; cấu hình chính và retry đã lưu riêng.",
+    "bytes": 682606
+  },
+  {
+    "source": "results/pilot_allseries_run.log",
+    "decision": "excluded",
+    "reason": "Pilot/lần gián đoạn, không phải tập kết quả chính thức; cấu hình chính và retry đã lưu riêng.",
+    "bytes": 4894
+  },
+  {
+    "source": "results/pilot_ids.json",
+    "decision": "excluded",
+    "reason": "Pilot/lần gián đoạn, không phải tập kết quả chính thức; cấu hình chính và retry đã lưu riêng.",
+    "bytes": 29
+  },
+  {
+    "source": "results/pilot_run.log",
+    "decision": "excluded",
+    "reason": "Pilot/lần gián đoạn, không phải tập kết quả chính thức; cấu hình chính và retry đã lưu riêng.",
+    "bytes": 970
+  },
+  {
+    "source": "results/profile_alignment_run.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 432
+  },
+  {
+    "source": "results/README.md",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 1419
+  },
+  {
+    "source": "results/real_figures_run.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 64
+  },
+  {
+    "source": "results/real_figures_run2.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 64
+  },
+  {
+    "source": "results/retry_ids.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 44
+  },
+  {
+    "source": "results/rq1_budget/checkpoint.json",
+    "decision": "excluded",
+    "reason": "Đầu ra/metadata lịch sử không được các chương trình đã chọn sử dụng; kết quả chính thức và nguồn kiểm chứng cần thiết đã giữ.",
+    "bytes": 145
+  },
+  {
+    "source": "results/rq1_budget/config.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 660
+  },
+  {
+    "source": "results/rq1_budget/environment.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 277
+  },
+  {
+    "source": "results/rq1_budget/results.csv",
+    "decision": "excluded",
+    "reason": "Bảng phẳng dẫn xuất/trùng bản ghi JSONL đầy đủ; chương trình phân tích hoặc pd.DataFrame tái tạo được, không rút bớt bản ghi.",
+    "bytes": 2262311
+  },
+  {
+    "source": "results/rq1_budget/results.jsonl",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 2317783
+  },
+  {
+    "source": "results/rq1_budget.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 11928
+  },
+  {
+    "source": "results/rq1_budget_cached/checkpoint.json",
+    "decision": "excluded",
+    "reason": "Đầu ra/metadata lịch sử không được các chương trình đã chọn sử dụng; kết quả chính thức và nguồn kiểm chứng cần thiết đã giữ.",
+    "bytes": 145
+  },
+  {
+    "source": "results/rq1_budget_cached/config.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 660
+  },
+  {
+    "source": "results/rq1_budget_cached/environment.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 277
+  },
+  {
+    "source": "results/rq1_budget_cached/results.csv",
+    "decision": "excluded",
+    "reason": "Bảng phẳng dẫn xuất/trùng bản ghi JSONL đầy đủ; chương trình phân tích hoặc pd.DataFrame tái tạo được, không rút bớt bản ghi.",
+    "bytes": 2262391
+  },
+  {
+    "source": "results/rq1_budget_cached/results.jsonl",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 2317863
+  },
+  {
+    "source": "results/rq1_budget_cached.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 11930
+  },
+  {
+    "source": "results/rq1_selection/ids.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 442
+  },
+  {
+    "source": "results/rq1_selection/selection.csv",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 3734
+  },
+  {
+    "source": "results/rq1_selection/sensitivity_ids.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 148
+  },
+  {
+    "source": "results/rq1_tolerance/checkpoint.json",
+    "decision": "excluded",
+    "reason": "Pilot/lần gián đoạn, không phải tập kết quả chính thức; cấu hình chính và retry đã lưu riêng.",
+    "bytes": 140
+  },
+  {
+    "source": "results/rq1_tolerance/config.json",
+    "decision": "excluded",
+    "reason": "Pilot/lần gián đoạn, không phải tập kết quả chính thức; cấu hình chính và retry đã lưu riêng.",
+    "bytes": 664
+  },
+  {
+    "source": "results/rq1_tolerance/results.jsonl",
+    "decision": "excluded",
+    "reason": "Pilot/lần gián đoạn, không phải tập kết quả chính thức; cấu hình chính và retry đã lưu riêng.",
+    "bytes": 14624
+  },
+  {
+    "source": "results/rq1_tolerance.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 548
+  },
+  {
+    "source": "results/rq1_tolerance_cached/checkpoint.json",
+    "decision": "excluded",
+    "reason": "Đầu ra/metadata lịch sử không được các chương trình đã chọn sử dụng; kết quả chính thức và nguồn kiểm chứng cần thiết đã giữ.",
+    "bytes": 144
+  },
+  {
+    "source": "results/rq1_tolerance_cached/config.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 664
+  },
+  {
+    "source": "results/rq1_tolerance_cached/environment.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 277
+  },
+  {
+    "source": "results/rq1_tolerance_cached/results.csv",
+    "decision": "excluded",
+    "reason": "Bảng phẳng dẫn xuất/trùng bản ghi JSONL đầy đủ; chương trình phân tích hoặc pd.DataFrame tái tạo được, không rút bớt bản ghi.",
+    "bytes": 35618709
+  },
+  {
+    "source": "results/rq1_tolerance_cached/results.jsonl",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 35674181
+  },
+  {
+    "source": "results/rq1_tolerance_cached.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 12388
+  },
+  {
+    "source": "results/sample_extraction.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 388
+  },
+  {
+    "source": "results/sensitivity/protocol.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 756
+  },
+  {
+    "source": "results/sensitivity/results.csv",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 20918
+  },
+  {
+    "source": "results/sensitivity/results.jsonl",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 41099
+  },
+  {
+    "source": "results/sensitivity_run.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 83390
+  },
+  {
+    "source": "results/training_audit/crack_seg_baseline_embedded_results.csv",
+    "decision": "included",
+    "reason": "Log huấn luyện được plot_training đọc trực tiếp; không phải bản results.csv trùng JSONL.",
+    "bytes": 17321
+  },
+  {
+    "source": "results/training_audit/training_metadata_audit.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 1447
+  },
+  {
+    "source": "results/training_audit/yolo26n_self_healing_finetuned_embedded_results.csv",
+    "decision": "included",
+    "reason": "Log huấn luyện được plot_training đọc trực tiếp; không phải bản results.csv trùng JSONL.",
+    "bytes": 7373
+  },
+  {
+    "source": "results/verification/active_report_inventory.json",
+    "decision": "excluded",
+    "reason": "Ảnh duyệt/diff/bàn giao/check cấu trúc báo cáo lịch sử, không cần cho kiểm chứng bộ mã đã chọn.",
+    "bytes": 47263
+  },
+  {
+    "source": "results/verification/algorithm_checks.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 1399
+  },
+  {
+    "source": "results/verification/algorithm_results.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 1228875
+  },
+  {
+    "source": "results/verification/analysis_checks.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 209
+  },
+  {
+    "source": "results/verification/code_manifest_20261130.json",
+    "decision": "excluded",
+    "reason": "Ảnh duyệt/diff/bàn giao/check cấu trúc báo cáo lịch sử, không cần cho kiểm chứng bộ mã đã chọn.",
+    "bytes": 1300
+  },
+  {
+    "source": "results/verification/compiled_backend_checks.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 339
+  },
+  {
+    "source": "results/verification/delivery_project_manifest.json",
+    "decision": "excluded",
+    "reason": "Ảnh duyệt/diff/bàn giao/check cấu trúc báo cáo lịch sử, không cần cho kiểm chứng bộ mã đã chọn.",
+    "bytes": 63251
+  },
+  {
+    "source": "results/verification/diffs/00-Title.diff",
+    "decision": "excluded",
+    "reason": "Ảnh duyệt/diff/bàn giao/check cấu trúc báo cáo lịch sử, không cần cho kiểm chứng bộ mã đã chọn.",
+    "bytes": 1078
+  },
+  {
+    "source": "results/verification/diffs/01-GioiThieu.diff",
+    "decision": "excluded",
+    "reason": "Ảnh duyệt/diff/bàn giao/check cấu trúc báo cáo lịch sử, không cần cho kiểm chứng bộ mã đã chọn.",
+    "bytes": 8269
+  },
+  {
+    "source": "results/verification/diffs/02-CoSoLyThuyet.diff",
+    "decision": "excluded",
+    "reason": "Ảnh duyệt/diff/bàn giao/check cấu trúc báo cáo lịch sử, không cần cho kiểm chứng bộ mã đã chọn.",
+    "bytes": 50690
+  },
+  {
+    "source": "results/verification/diffs/03-PhuongPhap.diff",
+    "decision": "excluded",
+    "reason": "Ảnh duyệt/diff/bàn giao/check cấu trúc báo cáo lịch sử, không cần cho kiểm chứng bộ mã đã chọn.",
+    "bytes": 60605
+  },
+  {
+    "source": "results/verification/diffs/04-KetQua.diff",
+    "decision": "excluded",
+    "reason": "Ảnh duyệt/diff/bàn giao/check cấu trúc báo cáo lịch sử, không cần cho kiểm chứng bộ mã đã chọn.",
+    "bytes": 58136
+  },
+  {
+    "source": "results/verification/diffs/05-KetLuan.diff",
+    "decision": "excluded",
+    "reason": "Ảnh duyệt/diff/bàn giao/check cấu trúc báo cáo lịch sử, không cần cho kiểm chứng bộ mã đã chọn.",
+    "bytes": 10076
+  },
+  {
+    "source": "results/verification/diffs/PhuLuc.diff",
+    "decision": "excluded",
+    "reason": "Ảnh duyệt/diff/bàn giao/check cấu trúc báo cáo lịch sử, không cần cho kiểm chứng bộ mã đã chọn.",
+    "bytes": 26896
+  },
+  {
+    "source": "results/verification/diffs/TaiLieuThamKhao.diff",
+    "decision": "excluded",
+    "reason": "Ảnh duyệt/diff/bàn giao/check cấu trúc báo cáo lịch sử, không cần cho kiểm chứng bộ mã đã chọn.",
+    "bytes": 11405
+  },
+  {
+    "source": "results/verification/geometry_checks.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 2660
+  },
+  {
+    "source": "results/verification/HISTORICAL_SOURCE_INVENTORY.csv",
+    "decision": "excluded",
+    "reason": "Ảnh duyệt/diff/bàn giao/check cấu trúc báo cáo lịch sử, không cần cho kiểm chứng bộ mã đã chọn.",
+    "bytes": 17050
+  },
+  {
+    "source": "results/verification/image_inventory_decisions.csv",
+    "decision": "excluded",
+    "reason": "Ảnh duyệt/diff/bàn giao/check cấu trúc báo cáo lịch sử, không cần cho kiểm chứng bộ mã đã chọn.",
+    "bytes": 9414
+  },
+  {
+    "source": "results/verification/new_figures_contact.jpg",
+    "decision": "excluded",
+    "reason": "Ảnh duyệt/diff/bàn giao/check cấu trúc báo cáo lịch sử, không cần cho kiểm chứng bộ mã đã chọn.",
+    "bytes": 274114
+  },
+  {
+    "source": "results/verification/nonconvex_limit.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 368
+  },
+  {
+    "source": "results/verification/original_project_diff.json",
+    "decision": "excluded",
+    "reason": "Ảnh duyệt/diff/bàn giao/check cấu trúc báo cáo lịch sử, không cần cho kiểm chứng bộ mã đã chọn.",
+    "bytes": 17229
+  },
+  {
+    "source": "results/verification/outer_cache_checks.json",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 348
+  },
+  {
+    "source": "results/verification/pdf_pages/contact-01.jpg",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 476909
+  },
+  {
+    "source": "results/verification/pdf_pages/contact-02.jpg",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 574860
+  },
+  {
+    "source": "results/verification/pdf_pages/contact-03.jpg",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 559729
+  },
+  {
+    "source": "results/verification/pdf_pages/contact-04.jpg",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 487867
+  },
+  {
+    "source": "results/verification/pdf_pages/contact-05.jpg",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 590519
+  },
+  {
+    "source": "results/verification/pdf_pages/contact-06.jpg",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 635874
+  },
+  {
+    "source": "results/verification/pdf_pages/contact-07.jpg",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 633845
+  },
+  {
+    "source": "results/verification/pdf_pages/contact-08.jpg",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 592895
+  },
+  {
+    "source": "results/verification/pdf_pages/contact-09.jpg",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 596264
+  },
+  {
+    "source": "results/verification/pdf_pages/contact-10.jpg",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 422703
+  },
+  {
+    "source": "results/verification/pdf_pages/cover_check.jpg",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 337248
+  },
+  {
+    "source": "results/verification/pdf_pages/final_page_28.png",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 297196
+  },
+  {
+    "source": "results/verification/pdf_review.json",
+    "decision": "excluded",
+    "reason": "Ảnh duyệt/diff/bàn giao/check cấu trúc báo cáo lịch sử, không cần cho kiểm chứng bộ mã đã chọn.",
+    "bytes": 1607
+  },
+  {
+    "source": "results/verification/profile_alignment.csv",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 17999
+  },
+  {
+    "source": "results/verification_final.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 5834
+  },
+  {
+    "source": "results/verification_run.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 5833
+  },
+  {
+    "source": "revision_history/tracking_before_20261130/CHANGELOG_DO_AN_CA_NHAN.md",
+    "decision": "excluded",
+    "reason": "Bản gốc/lịch sử sửa, không phải đầu vào của kết quả báo cáo hiện tại.",
+    "bytes": 5555
+  },
+  {
+    "source": "revision_history/tracking_before_20261130/DEFENSE_CHECKLIST.md",
+    "decision": "excluded",
+    "reason": "Bản gốc/lịch sử sửa, không phải đầu vào của kết quả báo cáo hiện tại.",
+    "bytes": 1862
+  },
+  {
+    "source": "revision_history/tracking_before_20261130/PENDING_VERIFICATION.md",
+    "decision": "excluded",
+    "reason": "Bản gốc/lịch sử sửa, không phải đầu vào của kết quả báo cáo hiện tại.",
+    "bytes": 3910
+  },
+  {
+    "source": "revision_history/tracking_before_20261130/REPORT_REVISION_TRACKER.md",
+    "decision": "excluded",
+    "reason": "Bản gốc/lịch sử sửa, không phải đầu vào của kết quả báo cáo hiện tại.",
+    "bytes": 31199
+  },
+  {
+    "source": "revision_history/tracking_before_20261130/SOURCE_VERIFICATION.md",
+    "decision": "excluded",
+    "reason": "Bản gốc/lịch sử sửa, không phải đầu vào của kết quả báo cáo hiện tại.",
+    "bytes": 8063
+  },
+  {
+    "source": "Sections/00-KyHieu.tex",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 1399
+  },
+  {
+    "source": "Sections/00-Title.aux",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 1633
+  },
+  {
+    "source": "Sections/00-Title.tex",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 3642
+  },
+  {
+    "source": "Sections/01-GioiThieu.aux",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 2757
+  },
+  {
+    "source": "Sections/01-GioiThieu.tex",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 5762
+  },
+  {
+    "source": "Sections/02-CoSoLyThuyet.aux",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 15278
+  },
+  {
+    "source": "Sections/02-CoSoLyThuyet.tex",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 42005
+  },
+  {
+    "source": "Sections/03-PhuongPhap.aux",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 9685
+  },
+  {
+    "source": "Sections/03-PhuongPhap.tex",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 26082
+  },
+  {
+    "source": "Sections/04-KetQua.aux",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 14504
+  },
+  {
+    "source": "Sections/04-KetQua.tex",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 21488
+  },
+  {
+    "source": "Sections/05-KetLuan.aux",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 2453
+  },
+  {
+    "source": "Sections/05-KetLuan.tex",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 5323
+  },
+  {
+    "source": "Sections/generated/day28.tex",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 869
+  },
+  {
+    "source": "Sections/generated/geometry_counts.tex",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 554
+  },
+  {
+    "source": "Sections/generated/geometry_properties.tex",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 659
+  },
+  {
+    "source": "Sections/generated/intervals.tex",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 814
+  },
+  {
+    "source": "Sections/generated/late_change.tex",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 780
+  },
+  {
+    "source": "Sections/generated/rq1.tex",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 767
+  },
+  {
+    "source": "Sections/generated/rq2.tex",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 568
+  },
+  {
+    "source": "Sections/generated/solver_sensitivity.tex",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 573
+  },
+  {
+    "source": "Sections/generated/thresholds.tex",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 841
+  },
+  {
+    "source": "Sections/PhuLuc.aux",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 3188
+  },
+  {
+    "source": "Sections/PhuLuc.tex",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 7096
+  },
+  {
+    "source": "Sections/TaiLieuThamKhao.aux",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 1916
+  },
+  {
+    "source": "Sections/TaiLieuThamKhao.tex",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 1903
+  },
+  {
+    "source": "SOURCE_VERIFICATION.md",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 11234
+  },
+  {
+    "source": "verification/audit_project.py",
+    "decision": "excluded",
+    "reason": "Hồ sơ nguồn/biên dịch/bản notebook lịch sử ngoài phụ thuộc cần chạy; chỉ giữ legacy_disk và 220 trạng thái dùng trực tiếp.",
+    "bytes": 2446
+  },
+  {
+    "source": "verification/BUILD_STATUS.md",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 1829
+  },
+  {
+    "source": "verification/circle_results.json",
+    "decision": "excluded",
+    "reason": "Hồ sơ nguồn/biên dịch/bản notebook lịch sử ngoài phụ thuộc cần chạy; chỉ giữ legacy_disk và 220 trạng thái dùng trực tiếp.",
+    "bytes": 74014
+  },
+  {
+    "source": "verification/circle_run.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 556
+  },
+  {
+    "source": "verification/compile_after_unused_minted.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 5910
+  },
+  {
+    "source": "verification/compile_attempt.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 17479
+  },
+  {
+    "source": "verification/compile_canonical_fonts.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 2266
+  },
+  {
+    "source": "verification/compile_delivery.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 1388
+  },
+  {
+    "source": "verification/compile_final.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 274799
+  },
+  {
+    "source": "verification/compile_fontconfig.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 2337
+  },
+  {
+    "source": "verification/compile_fontconfig_direct.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 2266
+  },
+  {
+    "source": "verification/compile_fonts.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 2476
+  },
+  {
+    "source": "verification/compile_latinmodern.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 3776
+  },
+  {
+    "source": "verification/compile_layout.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 417
+  },
+  {
+    "source": "verification/compile_layout_final.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 2641
+  },
+  {
+    "source": "verification/compile_verified.log",
+    "decision": "excluded",
+    "reason": "Log dài/kiểm tra bố cục PDF lịch sử; giữ JSON kiểm chứng liên quan tới thuật toán thay thế.",
+    "bytes": 1216
+  },
+  {
+    "source": "verification/csv_audit.py",
+    "decision": "excluded",
+    "reason": "Hồ sơ nguồn/biên dịch/bản notebook lịch sử ngoài phụ thuộc cần chạy; chỉ giữ legacy_disk và 220 trạng thái dùng trực tiếp.",
+    "bytes": 793
+  },
+  {
+    "source": "verification/csv_schema_audit.json",
+    "decision": "excluded",
+    "reason": "Hồ sơ nguồn/biên dịch/bản notebook lịch sử ngoài phụ thuộc cần chạy; chỉ giữ legacy_disk và 220 trạng thái dùng trực tiếp.",
+    "bytes": 400
+  },
+  {
+    "source": "verification/instructions/PROMPT_TIEP_TUC_DO_AN_CO_SO.md",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 55705
+  },
+  {
+    "source": "verification/instructions/QUY_TAC_CHUNG_DO_AN_CO_SO.md",
+    "decision": "excluded",
+    "reason": "Nguồn/bản thảo báo cáo hoặc hồ sơ bàn giao lịch sử; chỉ giữ chín bảng hiện hành và giao thức cần đối chiếu.",
+    "bytes": 32737
+  },
+  {
+    "source": "verification/package_delivery.py",
+    "decision": "excluded",
+    "reason": "Hồ sơ nguồn/biên dịch/bản notebook lịch sử ngoài phụ thuộc cần chạy; chỉ giữ legacy_disk và 220 trạng thái dùng trực tiếp.",
+    "bytes": 3817
+  },
+  {
+    "source": "verification/pdf_text_audit.txt",
+    "decision": "excluded",
+    "reason": "Hồ sơ nguồn/biên dịch/bản notebook lịch sử ngoài phụ thuộc cần chạy; chỉ giữ legacy_disk và 220 trạng thái dùng trực tiếp.",
+    "bytes": 67198
+  },
+  {
+    "source": "verification/reference_sources/220_trang_thai.csv",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 23259
+  },
+  {
+    "source": "verification/reference_sources/legacy_disk.py",
+    "decision": "included",
+    "reason": "Phụ thuộc chạy, đầu vào đủ tập, kết quả hoặc hình đang được báo cáo gọi; chi tiết manifest.",
+    "bytes": 11806
+  },
+  {
+    "source": "verification/reference_sources/training_saved_outputs.txt",
+    "decision": "excluded",
+    "reason": "Hồ sơ nguồn/biên dịch/bản notebook lịch sử ngoài phụ thuộc cần chạy; chỉ giữ legacy_disk và 220 trạng thái dùng trực tiếp.",
+    "bytes": 37294
+  },
+  {
+    "source": "verification/reference_sources/widthCr_Al1_source_readonly.txt",
+    "decision": "excluded",
+    "reason": "Hồ sơ nguồn/biên dịch/bản notebook lịch sử ngoài phụ thuộc cần chạy; chỉ giữ legacy_disk và 220 trạng thái dùng trực tiếp.",
+    "bytes": 171480
+  },
+  {
+    "source": "verification/source_changes.patch",
+    "decision": "excluded",
+    "reason": "Hồ sơ nguồn/biên dịch/bản notebook lịch sử ngoài phụ thuộc cần chạy; chỉ giữ legacy_disk và 220 trạng thái dùng trực tiếp.",
+    "bytes": 261640
+  },
+  {
+    "source": "verification/source_manifest.json",
+    "decision": "excluded",
+    "reason": "Hồ sơ nguồn/biên dịch/bản notebook lịch sử ngoài phụ thuộc cần chạy; chỉ giữ legacy_disk và 220 trạng thái dùng trực tiếp.",
+    "bytes": 2727
+  },
+  {
+    "source": "verification/static_audit.json",
+    "decision": "excluded",
+    "reason": "Hồ sơ nguồn/biên dịch/bản notebook lịch sử ngoài phụ thuộc cần chạy; chỉ giữ legacy_disk và 220 trạng thái dùng trực tiếp.",
+    "bytes": 364
+  },
+  {
+    "source": "verification/verify_circle.py",
+    "decision": "excluded",
+    "reason": "Hồ sơ nguồn/biên dịch/bản notebook lịch sử ngoài phụ thuộc cần chạy; chỉ giữ legacy_disk và 220 trạng thái dùng trực tiếp.",
+    "bytes": 3288
+  },
+  {
+    "source": "original_backup/Prism_source_original_20261129.zip",
+    "decision": "excluded",
+    "reason": "Bản gốc/lịch sử sửa, không phải đầu vào của kết quả báo cáo hiện tại.",
+    "bytes": 55733706
+  },
+  {
+    "source": "original_backup/Working_source_before_20261130.zip",
+    "decision": "excluded",
+    "reason": "Bản gốc/lịch sử sửa, không phải đầu vào của kết quả báo cáo hiện tại.",
+    "bytes": 56172785
+  }
+]

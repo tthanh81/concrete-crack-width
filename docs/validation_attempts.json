@@ -1,0 +1,173 @@
+[
+  {
+    "command": [
+      "python",
+      "code/workspace.py",
+      "init",
+      "outputs/validated"
+    ],
+    "returncode": 0,
+    "seconds": 3.171,
+    "log": "outputs\\validation_00.log"
+  },
+  {
+    "command": [
+      "python",
+      "code/workspace.py",
+      "exec",
+      "outputs/validated",
+      "verify_algorithms.py"
+    ],
+    "returncode": 0,
+    "seconds": 2.521,
+    "log": "outputs\\validation_01.log"
+  },
+  {
+    "command": [
+      "python",
+      "code/workspace.py",
+      "exec",
+      "outputs/validated",
+      "verify_geometry.py"
+    ],
+    "returncode": 0,
+    "seconds": 3.124,
+    "log": "outputs\\validation_02.log"
+  },
+  {
+    "command": [
+      "python",
+      "code/workspace.py",
+      "exec",
+      "outputs/validated",
+      "verify_nonconvex_limit.py"
+    ],
+    "returncode": 0,
+    "seconds": 2.614,
+    "log": "outputs\\validation_03.log"
+  },
+  {
+    "command": [
+      "python",
+      "code/workspace.py",
+      "exec",
+      "outputs/validated",
+      "verify_compiled_backend.py"
+    ],
+    "returncode": 0,
+    "seconds": 16.363,
+    "log": "outputs\\validation_04.log"
+  },
+  {
+    "command": [
+      "python",
+      "code/workspace.py",
+      "exec",
+      "outputs/validated",
+      "analyze_results.py",
+      "--application",
+      "results/application_final",
+      "--rq1",
+      "results/rq1_budget_cached"
+    ],
+    "returncode": 0,
+    "seconds": 15.924,
+    "log": "outputs\\validation_05.log"
+  },
+  {
+    "command": [
+      "python",
+      "code/workspace.py",
+      "exec",
+      "outputs/validated",
+      "extend_analysis.py"
+    ],
+    "returncode": 0,
+    "seconds": 6.777,
+    "log": "outputs\\validation_06.log"
+  },
+  {
+    "command": [
+      "python",
+      "code/workspace.py",
+      "exec",
+      "outputs/validated",
+      "make_report_tables.py"
+    ],
+    "returncode": 0,
+    "seconds": 8.07,
+    "log": "outputs\\validation_07.log"
+  },
+  {
+    "command": [
+      "python",
+      "code/workspace.py",
+      "exec",
+      "outputs/validated",
+      "check_repository.py"
+    ],
+    "returncode": 0,
+    "seconds": 2.818,
+    "log": "outputs\\validation_08.log"
+  },
+  {
+    "command": [
+      "python",
+      "code/workspace.py",
+      "exec",
+      "outputs/validated",
+      "plot_results.py"
+    ],
+    "returncode": 0,
+    "seconds": 20.005,
+    "log": "outputs\\validation_09.log"
+  },
+  {
+    "command": [
+      "python",
+      "code/workspace.py",
+      "exec",
+      "outputs/validated",
+      "plot_distributions.py"
+    ],
+    "returncode": 0,
+    "seconds": 3.926,
+    "log": "outputs\\validation_10.log"
+  },
+  {
+    "command": [
+      "python",
+      "code/workspace.py",
+      "exec",
+      "outputs/validated",
+      "plot_algorithms.py"
+    ],
+    "returncode": 0,
+    "seconds": 8.069,
+    "log": "outputs\\validation_11.log"
+  },
+  {
+    "command": [
+      "python",
+      "code/workspace.py",
+      "exec",
+      "outputs/validated",
+      "plot_method_diagrams.py"
+    ],
+    "returncode": 0,
+    "seconds": 1.885,
+    "log": "outputs\\validation_12.log"
+  },
+  {
+    "command": [
+      "python",
+      "code/workspace.py",
+      "exec",
+      "outputs/validated",
+      "plot_training.py"
+    ],
+    "returncode": 1,
+    "seconds": 2.549,
+    "log": "outputs\\validation_13.log"
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "paired": 15895,
+  "complete": 2070,
+  "independently_recomputed_series_stage_means": 48,
+  "conversion_and_midpoint": true,
+  "CCR_identities": "checked in primary analysis",
+  "result": "passed"
+}

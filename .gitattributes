@@ -1,0 +1,2 @@
+# Preserve audited source bytes on Windows and Unix; hashes depend on exact bytes.
+* -text

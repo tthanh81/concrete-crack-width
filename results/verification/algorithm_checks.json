@@ -1,0 +1,86 @@
+[
+  {
+    "check": "disk219",
+    "passed": true
+  },
+  {
+    "check": "disk interval",
+    "passed": true
+  },
+  {
+    "check": "legacy all220 states and selected arcs",
+    "passed": true
+  },
+  {
+    "check": "uploaded saved states220",
+    "passed": true
+  },
+  {
+    "check": "outer False ",
+    "passed": true
+  },
+  {
+    "check": "outer True ",
+    "passed": true
+  },
+  {
+    "check": "outer False _chord",
+    "passed": true
+  },
+  {
+    "check": "outer True _chord",
+    "passed": true
+  },
+  {
+    "check": "rectangle_radius",
+    "passed": true
+  },
+  {
+    "check": "rectangle_angle",
+    "passed": true
+  },
+  {
+    "check": "trapezoid_radius",
+    "passed": true
+  },
+  {
+    "check": "trapezoid_angle",
+    "passed": true
+  },
+  {
+    "check": "triangle_radius",
+    "passed": true
+  },
+  {
+    "check": "triangle_angle",
+    "passed": true
+  },
+  {
+    "check": "constant gamma",
+    "passed": true
+  },
+  {
+    "check": "outer budget status",
+    "passed": true
+  },
+  {
+    "check": "point failure propagated",
+    "passed": true
+  },
+  {
+    "check": "endpoint t0 0.0",
+    "passed": true
+  },
+  {
+    "check": "endpoint t0 1.0",
+    "passed": true
+  },
+  {
+    "check": "boundary rejected",
+    "passed": true
+  },
+  {
+    "check": "200 random concave inexact cases",
+    "passed": true
+  }
+]

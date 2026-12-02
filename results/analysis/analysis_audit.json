@@ -1,0 +1,13 @@
+{
+  "input_records": 19098,
+  "valid_geometry": 15895,
+  "converged": 15895,
+  "paired": 15895,
+  "complete_positions": 2070,
+  "positive_baseline_positions": 1984,
+  "notes": "Descriptive analysis; excluded failures remain missing; no physical closure imputation; no independence-based inference",
+  "hashes": {
+    "D:\\workspace\\prism_review_20261129\\results\\geometry\\geometry.csv": "3e5f8b338f1d85601313e68e037c36c529005470f4553478e46cf369fa93d663",
+    "D:\\workspace\\prism_review_20261129\\results\\application_final\\results.jsonl": "56dac6549cfe6c97f4f2640290ee749dc4047999852f47f809c893dc9dc345e5"
+  }
+}
