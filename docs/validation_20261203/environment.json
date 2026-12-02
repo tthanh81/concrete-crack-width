@@ -1,0 +1,13 @@
+{
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "processor": "",
+  "numpy": "2.3.5",
+  "pandas": "2.3.3",
+  "numba": "0.68.1",
+  "llvmlite": "0.50.0",
+  "geometry_sha256": "2f37a6ff3281a1ca20f265f562e161ed0d134a88d0dd79c647c81d9f770be3e2",
+  "ids_sha256": "112e4f937049e6a4b5b8b4770b366598e8702a85a5eb6f2c54f887aaf83e3505",
+  "solver_sha256": "4669f958cbb5eef160363dd7a492b8ccb550da57dd55fdc23b7c4568443e525a",
+  "inner_sha256": "bed7ff92252591f89e0a87e3407d154946c2a4e6ddb8e7a5aef00f1dc1d0e1d7"
+}

@@ -1,0 +1,101 @@
+{
+  "paired_runs": 144,
+  "records": 72,
+  "all_converged": true,
+  "checked_point_results": 139662,
+  "geometry_hashes_match": true,
+  "outer_bounds_recomputed_without_cache": true,
+  "maximum_outer_bound_difference_px": 0.0,
+  "stops_using_previous_valid_upper_bound": 7,
+  "independent_best_point_checks": 144,
+  "maximum_independent_point_bound_violation_px": 0.0,
+  "all_72_final_interval_pairs_overlap": true,
+  "historical_prefix_check": "All historical point entries, counters/status exact, bounds and angles within absolute 1e-9",
+  "analytic_tests": [
+    {
+      "check": "disk219",
+      "passed": true
+    },
+    {
+      "check": "disk interval",
+      "passed": true
+    },
+    {
+      "check": "legacy all220 states and selected arcs",
+      "passed": true
+    },
+    {
+      "check": "uploaded saved states220",
+      "passed": true
+    },
+    {
+      "check": "outer False ",
+      "passed": true
+    },
+    {
+      "check": "outer True ",
+      "passed": true
+    },
+    {
+      "check": "outer False _chord",
+      "passed": true
+    },
+    {
+      "check": "outer True _chord",
+      "passed": true
+    },
+    {
+      "check": "rectangle_radius",
+      "passed": true
+    },
+    {
+      "check": "rectangle_angle",
+      "passed": true
+    },
+    {
+      "check": "trapezoid_radius",
+      "passed": true
+    },
+    {
+      "check": "trapezoid_angle",
+      "passed": true
+    },
+    {
+      "check": "triangle_radius",
+      "passed": true
+    },
+    {
+      "check": "triangle_angle",
+      "passed": true
+    },
+    {
+      "check": "constant gamma",
+      "passed": true
+    },
+    {
+      "check": "outer budget status",
+      "passed": true
+    },
+    {
+      "check": "point failure propagated",
+      "passed": true
+    },
+    {
+      "check": "endpoint t0 0.0",
+      "passed": true
+    },
+    {
+      "check": "endpoint t0 1.0",
+      "passed": true
+    },
+    {
+      "check": "boundary rejected",
+      "passed": true
+    },
+    {
+      "check": "200 random concave inexact cases",
+      "passed": true
+    }
+  ],
+  "scope": "Independent edge-intersection/angular optimization is a numerical cross-check, not an interval certificate or independent proof of global outer maximum."
+}

@@ -1,5 +1,5 @@
 {
-  "report_sha256": "0c038122ae2a1c4b6d8006bcb9bc99739749c40df42ee3b25c14d63dd6a42ec1",
+  "report_sha256": "e371f9aeb1d04af048e8d42ac5a8f5f1455f0cc7fe353ffd7737a716ab47cc18",
   "files": [
     {
       "source": "code/analysis_helpers.py",
@@ -175,8 +175,8 @@
       "stored": [
         {
           "path": "code/make_report_tables.py",
-          "bytes": 8486,
-          "sha256": "2b29b7de556ba8c4da8d5948cc8558dc7410335ddb54fe0a3f405f73b2ae20b8"
+          "bytes": 6909,
+          "sha256": "11c507c6092b50bae47b01d832eeefaa28d77ad15a47fb5871ff99551baf4691"
         }
       ],
       "edited": true
@@ -250,11 +250,11 @@
       "stored": [
         {
           "path": "code/plot_results.py",
-          "bytes": 5285,
-          "sha256": "7a42427a24d435cd01e34a709fd36eb9c972107fc15361097aa8ff59e8caf3d5"
+          "bytes": 4072,
+          "sha256": "b47166dcaa35097827f99f5d2bdbbd49c0f0d8a6aad93b5d720d3ff3d7ecefcb"
         }
       ],
-      "edited": false
+      "edited": true
     },
     {
       "source": "code/plot_training.py",
@@ -745,11 +745,11 @@
       "stored": [
         {
           "path": "results/analysis/rq1_pair_summary.json",
-          "bytes": 382,
-          "sha256": "8f0ac7537f1c1a933569cfa386ebac22fb0b23e8a52a44058c7020cf766c0660"
+          "bytes": 2277,
+          "sha256": "199152207e1a3e6a20cb836572f94069f68579608c5cde80212078531ad19676"
         }
       ],
-      "edited": false
+      "edited": true
     },
     {
       "source": "results/analysis/rq1_summary.csv",
@@ -1960,11 +1960,11 @@
       "stored": [
         {
           "path": "figures/revision/rq1_comparison.png",
-          "bytes": 200588,
-          "sha256": "083ac863235dd2a0e665f675057670a297d546211983e2e35fd1ff025a9bd578"
+          "bytes": 112649,
+          "sha256": "17148f087ebbc42d87d18c46e78e8f6be40de525c6230be144921b997a8fc37a"
         }
       ],
-      "edited": false
+      "edited": true
     },
     {
       "source": "Images/revision/segmentation_flow.png",
@@ -2055,6 +2055,253 @@
         }
       ],
       "edited": false
+    },
+    {
+      "source": "code/run_rq1_complete.py",
+      "target": "code/run_rq1_complete.py",
+      "encoding": "copy",
+      "source_sha256": "4cb322c76c6990a1be9e8250852a2335cb4ebcb166d15a198162288949b3780a",
+      "source_bytes": 4065,
+      "stored": [
+        {
+          "path": "code/run_rq1_complete.py",
+          "bytes": 4065,
+          "sha256": "4cb322c76c6990a1be9e8250852a2335cb4ebcb166d15a198162288949b3780a"
+        }
+      ],
+      "edited": false,
+      "origin": "RQ1 approved update 2026-12-03"
+    },
+    {
+      "source": "code/check_rq1_complete.py",
+      "target": "code/check_rq1_complete.py",
+      "encoding": "copy",
+      "source_sha256": "8083cc0b68824363c54691eb58d3a5b756f304b70632ada8385b76dc80695275",
+      "source_bytes": 5010,
+      "stored": [
+        {
+          "path": "code/check_rq1_complete.py",
+          "bytes": 5010,
+          "sha256": "8083cc0b68824363c54691eb58d3a5b756f304b70632ada8385b76dc80695275"
+        }
+      ],
+      "edited": false,
+      "origin": "RQ1 approved update 2026-12-03"
+    },
+    {
+      "source": "code/summarize_rq1_complete.py",
+      "target": "code/summarize_rq1_complete.py",
+      "encoding": "copy",
+      "source_sha256": "0aefe062ee5a950309ac529a6f313d4eab8cba616fec57383e17b99099ad068a",
+      "source_bytes": 3222,
+      "stored": [
+        {
+          "path": "code/summarize_rq1_complete.py",
+          "bytes": 3222,
+          "sha256": "0aefe062ee5a950309ac529a6f313d4eab8cba616fec57383e17b99099ad068a"
+        }
+      ],
+      "edited": false,
+      "origin": "RQ1 approved update 2026-12-03"
+    },
+    {
+      "source": "code/rq1_outputs.py",
+      "target": "code/rq1_outputs.py",
+      "encoding": "copy",
+      "source_sha256": "335c3b578a8d085574e808e82613e00902fc699d569a565f68524a7be0b2e008",
+      "source_bytes": 2481,
+      "stored": [
+        {
+          "path": "code/rq1_outputs.py",
+          "bytes": 2481,
+          "sha256": "335c3b578a8d085574e808e82613e00902fc699d569a565f68524a7be0b2e008"
+        }
+      ],
+      "edited": false,
+      "origin": "RQ1 approved update 2026-12-03"
+    },
+    {
+      "source": "results/rq1_complete/previously_capped.csv",
+      "target": "results/rq1_complete/previously_capped.csv",
+      "encoding": "copy",
+      "source_sha256": "e02d46838756c22bd0087046f317c9b473fa9441ed9282fd0d83d4b120c17354",
+      "source_bytes": 2101,
+      "stored": [
+        {
+          "path": "results/rq1_complete/previously_capped.csv",
+          "bytes": 2101,
+          "sha256": "e02d46838756c22bd0087046f317c9b473fa9441ed9282fd0d83d4b120c17354"
+        }
+      ],
+      "edited": false,
+      "origin": "RQ1 approved update 2026-12-03"
+    },
+    {
+      "source": "results/rq1_complete/environment.json",
+      "target": "results/rq1_complete/environment.json",
+      "encoding": "copy",
+      "source_sha256": "338815ca178c6cf1dbc16179274a6e734ea0333d0c945069d1a07eab0aad8f0e",
+      "source_bytes": 575,
+      "stored": [
+        {
+          "path": "results/rq1_complete/environment.json",
+          "bytes": 575,
+          "sha256": "338815ca178c6cf1dbc16179274a6e734ea0333d0c945069d1a07eab0aad8f0e"
+        }
+      ],
+      "edited": false,
+      "origin": "RQ1 approved update 2026-12-03"
+    },
+    {
+      "source": "results/rq1_complete/validation.json",
+      "target": "results/rq1_complete/validation.json",
+      "encoding": "copy",
+      "source_sha256": "e83f2f8f3bd2664366e090263641059ffeea292499e52c23daeba8394cd5d805",
+      "source_bytes": 2213,
+      "stored": [
+        {
+          "path": "results/rq1_complete/validation.json",
+          "bytes": 2213,
+          "sha256": "e83f2f8f3bd2664366e090263641059ffeea292499e52c23daeba8394cd5d805"
+        }
+      ],
+      "edited": false,
+      "origin": "RQ1 approved update 2026-12-03"
+    },
+    {
+      "source": "results/rq1_complete/independent_point_checks.csv",
+      "target": "results/rq1_complete/independent_point_checks.csv",
+      "encoding": "copy",
+      "source_sha256": "8ddc62dbb725217d49d7c70176b9d2c02d9546bdd6ed325ab412cb7232cc09ad",
+      "source_bytes": 9631,
+      "stored": [
+        {
+          "path": "results/rq1_complete/independent_point_checks.csv",
+          "bytes": 9631,
+          "sha256": "8ddc62dbb725217d49d7c70176b9d2c02d9546bdd6ed325ab412cb7232cc09ad"
+        }
+      ],
+      "edited": false,
+      "origin": "RQ1 approved update 2026-12-03"
+    },
+    {
+      "source": "results/rq1_complete/config.json",
+      "target": "results/rq1_complete/config.json",
+      "encoding": "copy",
+      "source_sha256": "e69cd0cd24313a3129e290a9c7389ee7f80cc2d9e8ee67530331b1350c751a26",
+      "source_bytes": 703,
+      "stored": [
+        {
+          "path": "results/rq1_complete/config.json",
+          "bytes": 703,
+          "sha256": "e69cd0cd24313a3129e290a9c7389ee7f80cc2d9e8ee67530331b1350c751a26"
+        }
+      ],
+      "edited": false,
+      "origin": "RQ1 approved update 2026-12-03"
+    },
+    {
+      "source": "results/rq1_complete/results.jsonl",
+      "target": "results/rq1_complete/results.jsonl",
+      "encoding": "gzip_parts",
+      "source_sha256": "2102247cd2f99e941b22fb8e113db624972dda8849276f0cd52ee8079297922c",
+      "source_bytes": 47192690,
+      "stored": [
+        {
+          "path": "results/rq1_complete/results.jsonl.gz.part01",
+          "bytes": 8388608,
+          "sha256": "a2fe668d11e4c49dc3315525f4135933f8699a6c00364feaa948895c1bd88aba"
+        },
+        {
+          "path": "results/rq1_complete/results.jsonl.gz.part02",
+          "bytes": 5815049,
+          "sha256": "6ff3a78f41fc1c394fb3b75008ac4d697e74a179bb1f76f4e4098437b9ae87e1"
+        }
+      ],
+      "edited": false,
+      "origin": "RQ1 approved update 2026-12-03"
+    },
+    {
+      "source": "results/rq1_complete/summary.json",
+      "target": "results/rq1_complete/summary.json",
+      "encoding": "copy",
+      "source_sha256": "199152207e1a3e6a20cb836572f94069f68579608c5cde80212078531ad19676",
+      "source_bytes": 2277,
+      "stored": [
+        {
+          "path": "results/rq1_complete/summary.json",
+          "bytes": 2277,
+          "sha256": "199152207e1a3e6a20cb836572f94069f68579608c5cde80212078531ad19676"
+        }
+      ],
+      "edited": false,
+      "origin": "RQ1 approved update 2026-12-03"
+    },
+    {
+      "source": "results/rq1_complete/results.csv",
+      "target": "results/rq1_complete/results.csv",
+      "encoding": "copy",
+      "source_sha256": "5f3358bd81a1c3ed3e61830219df937d06e3fb1e449593a51c143cd89e8aa36a",
+      "source_bytes": 65350,
+      "stored": [
+        {
+          "path": "results/rq1_complete/results.csv",
+          "bytes": 65350,
+          "sha256": "5f3358bd81a1c3ed3e61830219df937d06e3fb1e449593a51c143cd89e8aa36a"
+        }
+      ],
+      "edited": false,
+      "origin": "RQ1 approved update 2026-12-03"
+    },
+    {
+      "source": "results/rq1_complete/pairs.csv",
+      "target": "results/rq1_complete/pairs.csv",
+      "encoding": "copy",
+      "source_sha256": "a284775a1fa450ec8882ee74265abb2ec1232cba7c4efea9a13d92d244505e7f",
+      "source_bytes": 16295,
+      "stored": [
+        {
+          "path": "results/rq1_complete/pairs.csv",
+          "bytes": 16295,
+          "sha256": "a284775a1fa450ec8882ee74265abb2ec1232cba7c4efea9a13d92d244505e7f"
+        }
+      ],
+      "edited": false,
+      "origin": "RQ1 approved update 2026-12-03"
+    },
+    {
+      "source": "results/analysis/rq1_complete_pairs.csv",
+      "target": "results/analysis/rq1_complete_pairs.csv",
+      "encoding": "copy",
+      "source_sha256": "a284775a1fa450ec8882ee74265abb2ec1232cba7c4efea9a13d92d244505e7f",
+      "source_bytes": 16295,
+      "stored": [
+        {
+          "path": "results/analysis/rq1_complete_pairs.csv",
+          "bytes": 16295,
+          "sha256": "a284775a1fa450ec8882ee74265abb2ec1232cba7c4efea9a13d92d244505e7f"
+        }
+      ],
+      "edited": false,
+      "origin": "RQ1 approved update 2026-12-03"
+    },
+    {
+      "source": "results/analysis/rq1_complete_summary.json",
+      "target": "results/analysis/rq1_complete_summary.json",
+      "encoding": "copy",
+      "source_sha256": "199152207e1a3e6a20cb836572f94069f68579608c5cde80212078531ad19676",
+      "source_bytes": 2277,
+      "stored": [
+        {
+          "path": "results/analysis/rq1_complete_summary.json",
+          "bytes": 2277,
+          "sha256": "199152207e1a3e6a20cb836572f94069f68579608c5cde80212078531ad19676"
+        }
+      ],
+      "edited": false,
+      "origin": "RQ1 approved update 2026-12-03"
     }
-  ]
+  ],
+  "previous_report_sha256": "0c038122ae2a1c4b6d8006bcb9bc99739749c40df42ee3b25c14d63dd6a42ec1",
+  "report_note": "Current source ZIP on user device has identical entry payloads; container timestamps can differ from downloadable copy."
 }

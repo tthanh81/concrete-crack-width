@@ -80,25 +80,8 @@ def main():
   r=sen[sen.variant==name].iloc[0];rows.append([label,n(r['n']),v(r.median_abs_shift,3),v(r.max_abs_shift,3),v(r.n_calls_median,1)])
  table('solver_sensitivity','Độ nhạy trên 24 trường hợp. Chênh lệch tuyệt đối so với cấu hình chính, đơn vị $\\mu$m; cùng miền S.','tab:solver-sensitivity',
    ['Thay đổi','$n$','TV tuyệt đối','Lớn nhất','TV số lần gọi'],rows)
- # Complete RQ1 datasets required to publish a table.
- rows=[];summary=[]
- for case,label in [('budget','Ngân sách 129'),('tolerance','Trần 4.097')]:
-  d=runs('rq1_'+case+'_cached');assert len(d)==144
-  pair=d[d.configuration=='L'].merge(d[d.configuration=='LC'],on='record_id',suffixes=('_L','_LC'),validate='one_to_one')
-  assert (pair.geometry_sha256_L==pair.geometry_sha256_LC).all()
-  assert (np.maximum(pair.L_L,pair.L_LC)<=np.minimum(pair.U_L,pair.U_LC)+1e-6).all()
-  both=pair[pair.status_L.eq('converged')&pair.status_LC.eq('converged')]
-  for mode in ['L','LC']:
-   h=d[d.configuration==mode];conv=h[h.status=='converged'];rows.append([label,mode,n(len(conv))+'/72',
-      v(h.n_calls.median(),1),n(h.chord_calls.median()),v(h.gap.median(),4),v(both['seconds_'+mode].median(),4)])
-  summary.append(dict(case=case,both_converged=len(both),LC_fewer=int((both.n_calls_LC<both.n_calls_L).sum()),
-     equal=int((both.n_calls_LC==both.n_calls_L).sum()),LC_more=int((both.n_calls_LC>both.n_calls_L).sum()),
-     median_call_ratio=float((both.n_calls_LC/both.n_calls_L).median()),
-     interval_overlap=True))
-  pair.to_csv(A/('rq1_'+case+'_pairs.csv'),index=False)
- table('rq1','So sánh trên 72 đầu vào cố định. Số lần gọi, số dây và gap lấy trung vị toàn tập; thời gian lấy trung vị trên các cặp cùng đạt (24 cặp ở ngân sách 129 và 64 cặp ở trần 4.097), đơn vị giây.','tab:rq1',
-  ['Thực nghiệm','Cấu hình','Đạt','Lần gọi','Tính dây','Gap (px)','Thời gian'],rows,align='llrrrrr')
- (A/'rq1_pair_summary.json').write_text(json.dumps(summary,indent=2))
+ from rq1_outputs import write_table
+ write_table(ROOT,OUT)
  print('Generated all tables')
 
 if __name__=='__main__':main()

@@ -1,0 +1,14 @@
+{
+  "epsilon_px": 0.25,
+  "eta_px": 0.1,
+  "max_calls": null,
+  "point_max_splits": 200000,
+  "pixel_to_um": 3.96875,
+  "trace": false,
+  "backend": "numba",
+  "purpose": "Paired RQ1 until identical tolerance; no outer call ceiling; original 72 IDs, point solver, and inner split ceiling unchanged",
+  "representative": "(L+U)/2; numerical half-gap retained; failures excluded rather than assigned zero",
+  "geometry": "union retaining holes; central Gridline intersection midpoint; reflex cuts; fixed S; trim=0.1 per endpoint",
+  "continuation": "fresh deterministic solves, no reuse of old point states",
+  "time_comparison": "new L and LC runs on the same machine; no pooling of historical timings"
+}

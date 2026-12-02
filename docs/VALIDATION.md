@@ -24,3 +24,8 @@ Hai lỗi đóng gói được phát hiện và sửa trước push: workspace c
 Chưa kiểm tra cài đặt từ đầu trên máy sạch; thư mục masks toàn tập/nhãn test còn ngoài repo như README nêu. Các kiểm chứng này không xác nhận độ chính xác vật lý, độc lập cấp mẫu hoặc phục hồi cơ tính.
 
 Git attributes giữ nguyên byte khi clone trên Windows/Unix. Trước commit, mọi blob nguồn được chọn đều được so SHA-256 trực tiếp trong Git index với manifest. Chỉ bỏ dòng trắng thừa cuối chín bảng tham chiếu; nội dung so bảng chuẩn hóa khoảng trắng không đổi.
+
+
+# Kiểm tra cập nhật RQ1 ngày 03/12/2026
+
+Lượt mới có đủ 144 kết quả hoàn thành; không dùng giới hạn ngoài 4.097. Chi tiết tại [RQ1_UPDATE_20261203.md](RQ1_UPDATE_20261203.md), hồ sơ tại validation_20261203/. Đã khởi tạo workspace mới, kiểm tra hash, sinh lại đủ 9 bảng và chạy check_repository.py; chỉ bảng RQ1 đổi nội dung. Đã chạy lại check_rq1_complete.py từ bản nguồn khôi phục. PDF mới biên dịch 66 trang, không thiếu khóa trích dẫn hoặc nhãn; 13 mục tài liệu tham khảo giữ nguyên. Các giới hạn của kiểm chứng số và dữ liệu trong phần lịch sử vẫn áp dụng.

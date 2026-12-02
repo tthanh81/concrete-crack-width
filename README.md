@@ -5,7 +5,7 @@
 
 Một **Thuật toán 2** có hai cấu hình **Alg2-L** (cận Lipschitz) và **Alg2-LC** (bổ sung cận lõm khi hợp lệ). Thuật toán 1 tính độ rộng tại điểm và được Thuật toán 2 gọi. Không có thí nghiệm đối chiếu Alg1 tại p0 với MANwidth trong bộ nộp này. p0 vẫn thuộc dữ liệu hình học để xác định miền S.
 
-- **RQ1:** hiệu quả L/LC trên 72 đầu vào cố định, ở ngân sách 129 và trần 4.097 lần gọi.
+- **RQ1:** hiệu quả L/LC trên 72 đầu vào cố định; chạy đến cùng dung sai, không áp trần số lần gọi bên ngoài. Cả hai đạt 72/72; LC ít lần gọi hơn ở 49 cặp, bằng nhau ở 23 cặp.
 - **RQ2:** đối chiếu Alg2-LC và MANwidth trên 15.895 bản ghi đạt dung sai.
 - **RQ3:** thu hẹp theo thời gian trên F = 2.070 vị trí đủ sáu thời điểm; CCR trên C = 1.984 vị trí có hai độ rộng ban đầu dương.
 
@@ -79,7 +79,8 @@ Bỏ `--limit 1` và đổi `--out` để tính toàn tập khi thực sự cầ
 |---|---|
 | Kết quả LC chính thức, mọi trạng thái/cận tại điểm | `results/application_final/results.jsonl.gz`, `merge_audit.json` |
 | Nguồn hợp và cấu hình retry | `results/application_numba/`, `results/application_retry/`, `results/retry_ids.json` |
-| Hai thực nghiệm L/LC đã tối ưu cache | `results/rq1_budget_cached/`, `results/rq1_tolerance_cached/` |
+| RQ1 hiện hành: 72 cặp đến cùng dung sai | `results/rq1_complete/` (144 lượt mới, cận tại điểm, kiểm chứng và môi trường) |
+| RQ1 lịch sử có trần, giữ để đối chiếu | `results/rq1_budget_cached/`, `results/rq1_tolerance_cached/`; không ghép thời gian với RQ1 mới |
 | ID và cách chọn 72/24 trường hợp | `results/rq1_selection/`, `code/select_rq1.py` |
 | RQ2 | `results/analysis/rq2_summary.csv`, `largest_differences.csv`; hình `paired_width_differences.png` |
 | RQ3 và độ nhạy thống kê | `results/analysis/trajectory_summary.csv`, `interval_summary.csv`, `thresholds.tex` trong `docs/table_reference/`, bảng bỏ ảnh; hình CCR/width/weighting |
@@ -89,9 +90,9 @@ Bỏ `--limit 1` và đổi `--out` để tính toàn tập khi thực sự cầ
 
 ## Dung sai và trạng thái
 
-Chính thức: epsilon = 0,25 px, eta = 0,1 px, 1 px = 3,96875 µm; bỏ 10% mỗi đầu đoạn; ngân sách ngoài 257, trong 200.000 lần chia. Retry đã định trước giữ cùng S/G/dung sai, tăng ngân sách ngoài lên 1.025 và trong lên 1.000.000. RQ1 dùng 129 hoặc 4.097. Các cặp độ nhạy là (epsilon, eta) = (0,125; 0,05) và (0,5; 0,1) px.
+Chính thức: epsilon = 0,25 px, eta = 0,1 px, 1 px = 3,96875 µm; bỏ 10% mỗi đầu đoạn; ngân sách ngoài 257, trong 200.000 lần chia. Retry đã định trước giữ cùng S/G/dung sai, tăng ngân sách ngoài lên 1.025 và trong lên 1.000.000. RQ1 hiện hành không áp trần số lần gọi bên ngoài; giới hạn tại điểm vẫn 200.000 và không bị chạm ở 144 lượt mới. Các mốc 129/4.097 chỉ thuộc hồ sơ lịch sử. Các cặp độ nhạy là (epsilon, eta) = (0,125; 0,05) và (0,5; 0,1) px.
 
-`converged`: đạt dung sai; `budget`: hết ngân sách ngoài; `point_budget`: phép gọi tại điểm hết ngân sách; `resolution`/`point_resolution`: giới hạn phân giải số; `invalid_bounds`/`constant_inconsistent`: phát hiện cận không nhất quán. Hình học có trạng thái riêng trong geometry.csv, không được thay thất bại bằng độ rộng 0. L đạt 24/72 và 64/72; LC đạt 72/72 ở cả hai RQ1. Thời gian là thời gian thực thi trên máy có tải nền, không phải benchmark phần cứng độc lập.
+`converged`: đạt dung sai; `budget`: hết ngân sách ngoài; `point_budget`: phép gọi tại điểm hết ngân sách; `resolution`/`point_resolution`: giới hạn phân giải số; `invalid_bounds`/`constant_inconsistent`: phát hiện cận không nhất quán. Hình học có trạng thái riêng trong geometry.csv, không được thay thất bại bằng độ rộng 0. RQ1 hiện hành: L và LC đều đạt 72/72; hồ sơ lịch sử L đạt 24/72 và 64/72 khi có trần. Thời gian là thời gian thực thi trên máy có tải nền, không phải benchmark phần cứng độc lập.
 
 ## Dữ liệu và giới hạn chạy lại
 
@@ -111,4 +112,22 @@ Suy luận mẫu cần cài thêm `requirements-inference.txt`; các phiên bả
 
 Chưa có ánh xạ đầy đủ ảnh–mẫu vật lý để suy luận độc lập; phân tích hiện tại là mô tả, không dùng CI/ANOVA làm kết luận ở cấp mẫu bê tông.
 
-PDF cuối chưa được tải. Xem [report/README.md](report/README.md). Không có giấy phép mới áp lên mã/dữ liệu kế thừa; giữ repo private để kiểm tra trước khi quyết định chia sẻ.
+PDF cập nhật ngày 03/12/2026 đã có tại [report/README.md](report/README.md). Không có giấy phép mới áp lên mã/dữ liệu kế thừa; repo hiện public theo yêu cầu của chủ sở hữu.
+
+## Cập nhật RQ1 ngày 03/12/2026
+
+Kết quả được duyệt: chạy mới đủ 144 lượt trên cùng môi trường Linux, epsilon=.25 px, eta=.1 px; không ghép số thời gian Windows cũ. Tám trường hợp L từng dừng ở 4.097 đều đạt khi tính tiếp từ đầu, cần 4.457–15.432 lần gọi. Số lần gọi trung vị L/LC: 1.252,5/5; số lần tính dây: 2.829.727/24.167; tỷ số LC/L theo cặp trung vị 0,005649. LC có thời gian cao hơn trong 12 cặp có cùng số lần gọi/tính dây, nên không kết luận luôn nhanh hơn.
+
+Đã kiểm tra 139.662 kết quả tại điểm, đối chứng độc lập 144 điểm tốt nhất, mọi cặp khoảng cận cuối giao nhau. Đây là kiểm chứng binary64. Xem [hồ sơ cập nhật](docs/RQ1_UPDATE_20261203.md).
+
+Khởi tạo workspace mới như trên; bảng/hình sẽ dùng `results/rq1_complete/`. Để chạy lại RQ1 từ đầu (có thể mất nhiều phút):
+
+```bash
+python code/workspace.py exec outputs/review verify_algorithms.py
+python code/workspace.py exec outputs/review run_rq1_complete.py --out results/rq1_recomputed
+python code/workspace.py exec outputs/review check_rq1_complete.py --out results/rq1_recomputed
+```
+
+`--out results/rq1_recomputed` tạo lượt đo riêng, giữ kết quả chính thức nguyên vẹn. Chương trình tiếp tục các cặp còn thiếu trong thư mục đó; muốn đo mới hoàn toàn, chọn một tên `--out` chưa có. Không ghép thời gian giữa các môi trường.
+
+Trạng thái điểm RQ1 mới được nén gzip không mất dữ liệu và chia hai phần; workspace.py tự ghép, giải nén và đối chiếu hash JSONL.
