@@ -46,7 +46,7 @@ python code/workspace.py exec outputs/review verify_nonconvex_limit.py
 Phân tích lại từ kết quả đã lưu, không giải lại toàn bộ:
 
 ```bash
-python code/workspace.py exec outputs/review analyze_results.py --application results/application_final --rq1 results/rq1_budget_cached
+python code/workspace.py exec outputs/review analyze_results.py --application results/application_final --rq1 results/rq1_complete
 python code/workspace.py exec outputs/review extend_analysis.py
 python code/workspace.py exec outputs/review make_report_tables.py
 python code/workspace.py exec outputs/review check_repository.py
