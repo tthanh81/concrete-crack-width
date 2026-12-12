@@ -1,0 +1,2 @@
+pairs,fewer_LC_calls,equal_calls,more_LC_calls,median_pair_call_ratio,median_pair_chord_ratio,median_pair_time_ratio,timing_repetitions,sample_scope,timing_note
+72,47,25,0,0.007404477975176442,0.008649397193915609,0.007752405540407698,1,Four CSV Image1 groups; fixed geometric sample,One warmed serial pass; descriptive runtime comparison only

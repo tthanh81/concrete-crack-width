@@ -1,0 +1,10 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.14.1+cpu
+torchvision==0.29.2+cpu
+numpy==2.5.4
+shapely==2.2.0
+pillow==13.0.0
+contourpy==1.4.0
+ultralytics==8.4.212
+opencv-python==5.1.0.95
+matplotlib==3.11.2
