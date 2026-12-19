@@ -1,7 +1,16 @@
 # Độ rộng và sự thu hẹp vết nứt bê tông
 
-
 Thuật toán 1 tính độ rộng tại một điểm của miền lồi S. Thuật toán 2 tìm cực đại W(S;G) trên đoạn G. Cấu hình L dùng cận Lipschitz. LC bổ sung cận từ tính lõm với các giá trị điểm dạng khoảng. Phân tích theo thời gian dùng LC.
+
+## Kiểm tra số liệu
+
+[Mã đối chiếu](scripts/verify_report.py)
+
+Từ thư mục gốc, chạy `python scripts/verify_report.py` với Python 3.10 trở lên. Chương trình chỉ dùng thư viện chuẩn, đọc hai bảng `rq1_pairs.csv` và `trajectories.csv` trong `results/analysis/` và dừng nếu kết quả khác các giá trị kỳ vọng.
+
+- **RQ1** kiểm tra 72 cặp theo thứ tự chạy, số lần gọi, số dây và thời gian đã ghi.
+- **RQ2** phân loại 2.095 vạch theo cận ngày 0 và 28, đồng thời kiểm tra các lần tăng giữa hai mốc liên tiếp.
+- **RQ3** lần lượt bỏ từng ảnh trong 34 ảnh có vạch đủ mốc, rồi so sánh các khoảng CCR khi lấy trung bình theo vạch và theo ảnh.
 
 ## Kết quả chính
 
