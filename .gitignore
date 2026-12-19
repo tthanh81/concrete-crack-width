@@ -6,13 +6,5 @@ downloads/
 *.pyc
 *.log
 
-# XeLaTeX build files
-report/**/*.aux
-report/**/*.lof
-report/**/*.lot
-report/**/*.out
-report/**/*.toc
-report/**/*.synctex.gz
-report/**/*.fls
-report/**/*.fdb_latexmk
-report/**/*.xdv
+# Keep the local report out of Git
+/report/
